@@ -1,0 +1,456 @@
+crop,commodity,storage_option,storage_cost_rs_per_quintal_per_day,spoilage_pct_per_day,max_days_in_storage
+Achhu,Gur(Jaggery),Ambient,0.1,0.15,30
+Achhu,Gur(Jaggery),Warehouse,0.25,0.075,120
+Achhu,Jaggery,Ambient,0.1,0.15,30
+Achhu,Jaggery,Warehouse,0.25,0.075,120
+Alasande Gram,Alasande Gram,Ambient,0.1,0.08,30
+Alasande Gram,Alasande Gram,Warehouse,0.25,0.04,180
+Alsandikai,Alsandikai,Ambient,0.6,5.0,3
+Alsandikai,Alsandikai,Cold_Storage,3.5,1.25,12
+Antawala,Antawala,Ambient,0.1,0.1,30
+Antawala,Antawala,Warehouse,0.25,0.05,180
+Arhar (Whole),Red gram/Arhar/Tur(whole),Ambient,0.1,0.08,30
+Arhar (Whole),Red gram/Arhar/Tur(whole),Warehouse,0.25,0.04,180
+Arhar Dal(Tur),Arhar Dal(Tur Dal),Ambient,0.1,0.08,30
+Arhar Dal(Tur),Arhar Dal(Tur Dal),Warehouse,0.25,0.04,180
+Ashgourd,Ashgourd,Ambient,0.5,2.0,6
+Ashgourd,Ashgourd,Cold_Storage,3.0,0.5,25
+Avare (Whole),Avare Dal,Ambient,0.1,0.08,30
+Avare (Whole),Avare Dal,Warehouse,0.25,0.04,180
+Average (Whole),Bengal Gram(Gram)(Whole),Ambient,0.1,0.08,30
+Average (Whole),Bengal Gram(Gram)(Whole),Warehouse,0.25,0.04,180
+Badami,Mango,Ambient,0.6,4.0,4
+Badami,Mango,Cold_Storage,4.0,1.2,14
+Ball,Copra,Ambient,0.1,0.1,30
+Ball,Copra,Warehouse,0.25,0.05,180
+Banana - Green,Banana - Green,Ambient,0.6,4.0,4
+Banana - Green,Banana - Green,Cold_Storage,4.0,1.2,14
+Beans (Whole),Beans,Ambient,0.6,5.0,3
+Beans (Whole),Beans,Cold_Storage,3.5,1.25,12
+Beelary-Red,Onion,Ambient,0.3,0.6,15
+Beelary-Red,Onion,Warehouse,0.5,0.36,45
+Beelary-Red,Onion,Cold_Storage,1.2,0.12,120
+Beetroot,Beetroot,Ambient,0.5,2.0,6
+Beetroot,Beetroot,Cold_Storage,3.0,0.5,25
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),Ambient,0.1,0.08,30
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),Warehouse,0.25,0.04,180
+Bette,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Bette,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Bhindi,Bhindi(Ladies Finger),Ambient,0.6,5.0,3
+Bhindi,Bhindi(Ladies Finger),Cold_Storage,3.5,1.25,12
+Big (With Shell),Groundnut,Ambient,0.1,0.1,30
+Big (With Shell),Groundnut,Warehouse,0.25,0.05,180
+Bitter Gourd,Bitter gourd,Ambient,0.6,5.0,3
+Bitter Gourd,Bitter gourd,Cold_Storage,3.5,1.25,12
+Black,Grapes,Ambient,0.6,4.0,4
+Black,Grapes,Cold_Storage,4.0,1.2,14
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),Ambient,0.1,0.08,30
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),Warehouse,0.25,0.04,180
+Black Gram Dal,Black Gram Dal (Urd Dal),Ambient,0.1,0.08,30
+Black Gram Dal,Black Gram Dal (Urd Dal),Warehouse,0.25,0.04,180
+Black Pepper,Black pepper,Ambient,0.1,0.1,30
+Black Pepper,Black pepper,Warehouse,0.25,0.05,180
+Black Pepper,Black pepper,Cold_Storage,1.5,0.03,270
+Boiled Rice,Rice,Ambient,0.1,0.05,30
+Boiled Rice,Rice,Warehouse,0.25,0.025,180
+Bottle Gourd,Bottle gourd,Ambient,0.5,2.0,6
+Bottle Gourd,Bottle gourd,Cold_Storage,3.0,0.5,25
+Brinjal,Brinjal,Ambient,0.6,5.0,3
+Brinjal,Brinjal,Cold_Storage,3.5,1.25,12
+Broken Rice,Rice,Ambient,0.1,0.05,30
+Broken Rice,Rice,Warehouse,0.25,0.025,180
+Bullar-W,Bullar,Ambient,0.5,2.0,6
+Bullar-W,Bullar,Cold_Storage,3.0,0.5,25
+Bunch Beans,Bunch Beans,Ambient,0.6,5.0,3
+Bunch Beans,Bunch Beans,Cold_Storage,3.5,1.25,12
+Byadgi,Dry Chillies,Ambient,0.1,0.1,30
+Byadgi,Dry Chillies,Warehouse,0.25,0.05,180
+Byadgi,Dry Chillies,Cold_Storage,1.5,0.03,270
+Cabbage,Cabbage,Ambient,0.5,2.0,6
+Cabbage,Cabbage,Cold_Storage,3.0,0.5,25
+Capsicum,Capsicum,Ambient,0.6,5.0,3
+Capsicum,Capsicum,Cold_Storage,3.5,1.25,12
+Carrot,Carrot,Ambient,0.5,2.0,6
+Carrot,Carrot,Cold_Storage,3.0,0.5,25
+Castor seed,Castor Seed,Ambient,0.1,0.1,30
+Castor seed,Castor Seed,Warehouse,0.25,0.05,180
+Cauliflower,Cauliflower,Ambient,0.6,5.0,3
+Cauliflower,Cauliflower,Cold_Storage,3.5,1.25,12
+Chali,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Chali,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Chapparada Avarekai,Chapparad Avare,Ambient,0.6,5.0,3
+Chapparada Avarekai,Chapparad Avare,Cold_Storage,3.5,1.25,12
+Chennangi Dal,Chennangi Dal,Ambient,0.1,0.08,30
+Chennangi Dal,Chennangi Dal,Warehouse,0.25,0.04,180
+Chilly Capsicum,Chilly Capsicum,Ambient,0.6,5.0,3
+Chilly Capsicum,Chilly Capsicum,Cold_Storage,3.5,1.25,12
+Churu,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Churu,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Coarse,Rice,Ambient,0.1,0.05,30
+Coarse,Rice,Warehouse,0.25,0.025,180
+Coarse (I.R.20),Rice,Ambient,0.1,0.05,30
+Coarse (I.R.20),Rice,Warehouse,0.25,0.025,180
+Coconut,Coconut,Ambient,0.1,0.2,30
+Coconut,Coconut,Warehouse,0.25,0.1,180
+Common,Cummin Seed(Jeera),Ambient,0.1,0.1,30
+Common,Cummin Seed(Jeera),Warehouse,0.25,0.05,180
+Common,Cummin Seed(Jeera),Cold_Storage,1.5,0.03,270
+Copra,Copra,Ambient,0.1,0.1,30
+Copra,Copra,Warehouse,0.25,0.05,180
+Coriander,Coriander(Leaves),Ambient,0.5,10.0,2
+Coriander,Coriander(Leaves),Cold_Storage,4.0,3.0,7
+Coriander Seed,Corriander seed,Ambient,0.1,0.1,30
+Coriander Seed,Corriander seed,Warehouse,0.25,0.05,180
+Coriander Seed,Corriander seed,Cold_Storage,1.5,0.03,270
+Cowpea (Veg),Cowpea(Veg),Ambient,0.6,5.0,3
+Cowpea (Veg),Cowpea(Veg),Cold_Storage,3.5,1.25,12
+Cowpea (Whole),Cowpea (Lobia/Karamani),Ambient,0.1,0.08,30
+Cowpea (Whole),Cowpea (Lobia/Karamani),Warehouse,0.25,0.04,180
+Cucumbar,Cucumbar(Kheera),Ambient,0.6,5.0,3
+Cucumbar,Cucumbar(Kheera),Cold_Storage,3.5,1.25,12
+Drumstick,Drumstick,Ambient,0.6,5.0,3
+Drumstick,Drumstick,Cold_Storage,3.5,1.25,12
+Dry Grapes,Dry Grapes,Ambient,0.1,0.1,30
+Dry Grapes,Dry Grapes,Warehouse,0.25,0.05,180
+Dry Grapes,Dry Grapes,Cold_Storage,1.5,0.03,270
+Elakki Bale,Banana,Ambient,0.6,4.0,4
+Elakki Bale,Banana,Cold_Storage,4.0,1.2,14
+Elephant Yam (Suran),Elephant Yam (Suran),Ambient,0.3,0.5,15
+Elephant Yam (Suran),Elephant Yam (Suran),Warehouse,0.5,0.3,45
+Elephant Yam (Suran),Elephant Yam (Suran),Cold_Storage,1.2,0.1,120
+Feeds (Poultry Quality),Ragi(Finger Millet),Ambient,0.1,0.05,30
+Feeds (Poultry Quality),Ragi(Finger Millet),Warehouse,0.25,0.025,180
+Fine,Ragi(Finger Millet),Ambient,0.1,0.05,30
+Fine,Ragi(Finger Millet),Warehouse,0.25,0.025,180
+Fine,Rice,Ambient,0.1,0.05,30
+Fine,Rice,Warehouse,0.25,0.025,180
+Garlic,Garlic,Ambient,0.3,0.5,15
+Garlic,Garlic,Warehouse,0.5,0.3,45
+Garlic,Garlic,Cold_Storage,1.2,0.1,120
+Gejje,Groundnut,Ambient,0.1,0.1,30
+Gejje,Groundnut,Warehouse,0.25,0.05,180
+Gorabalu,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Gorabalu,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Grade-I,Coconut,Ambient,0.1,0.2,30
+Grade-I,Coconut,Warehouse,0.25,0.1,180
+Grade-III,Coconut,Ambient,0.1,0.2,30
+Grade-III,Coconut,Warehouse,0.25,0.1,180
+Green (Whole),Green Gram(Moong)(Whole),Ambient,0.1,0.08,30
+Green (Whole),Green Gram(Moong)(Whole),Warehouse,0.25,0.04,180
+Green Avare (W),Green Avare (W),Ambient,0.6,5.0,3
+Green Avare (W),Green Avare (W),Cold_Storage,3.5,1.25,12
+Green Chilly,Green Chilli,Ambient,0.6,5.0,3
+Green Chilly,Green Chilli,Cold_Storage,3.5,1.25,12
+Green Ginger,Ginger(Green),Ambient,0.3,1.0,15
+Green Ginger,Ginger(Green),Warehouse,0.5,0.6,45
+Green Ginger,Ginger(Green),Cold_Storage,1.2,0.2,120
+Green Gram Dal,Green Gram Dal (Moong Dal),Ambient,0.1,0.08,30
+Green Gram Dal,Green Gram Dal (Moong Dal),Warehouse,0.25,0.04,180
+Green Peas,Green Peas,Ambient,0.6,5.0,3
+Green Peas,Green Peas,Cold_Storage,3.5,1.25,12
+Ground Nut Seed,Ground Nut Seed,Ambient,0.1,0.1,30
+Ground Nut Seed,Ground Nut Seed,Warehouse,0.25,0.05,180
+Hamsa St.,Rice,Ambient,0.1,0.05,30
+Hamsa St.,Rice,Warehouse,0.25,0.025,180
+Hansa,Paddy(Common),Ambient,0.1,0.05,30
+Hansa,Paddy(Common),Warehouse,0.25,0.025,180
+Hansa,Rice,Ambient,0.1,0.05,30
+Hansa,Rice,Warehouse,0.25,0.025,180
+Hapus(Alphaso),Mango,Ambient,0.6,4.0,4
+Hapus(Alphaso),Mango,Cold_Storage,4.0,1.2,14
+Honge Seed,Honge seed,Ambient,0.1,0.1,30
+Honge Seed,Honge seed,Warehouse,0.25,0.05,180
+Horse gram (Whole),Kulthi(Horse Gram),Ambient,0.1,0.08,30
+Horse gram (Whole),Kulthi(Horse Gram),Warehouse,0.25,0.04,180
+Hosur Red,Sweet Potato,Ambient,0.3,0.5,15
+Hosur Red,Sweet Potato,Warehouse,0.5,0.3,45
+Hosur Red,Sweet Potato,Cold_Storage,1.2,0.1,120
+Hybrid,Tomato,Ambient,0.6,6.0,3
+Hybrid,Tomato,Cold_Storage,3.5,1.5,12
+Hybrid/Local,Maize,Ambient,0.1,0.05,30
+Hybrid/Local,Maize,Warehouse,0.25,0.025,180
+I.R.-64,Rice,Ambient,0.1,0.05,30
+I.R.-64,Rice,Warehouse,0.25,0.025,180
+IR 20,Rice,Ambient,0.1,0.05,30
+IR 20,Rice,Warehouse,0.25,0.025,180
+IR 20 Fine Raw,Rice,Ambient,0.1,0.05,30
+IR 20 Fine Raw,Rice,Warehouse,0.25,0.025,180
+J.H.,Cashewnuts,Ambient,0.1,0.1,30
+J.H.,Cashewnuts,Warehouse,0.25,0.05,180
+Jack Fruit,Jack Fruit(Ripe),Ambient,0.6,4.0,4
+Jack Fruit,Jack Fruit(Ripe),Cold_Storage,4.0,1.2,14
+Jalander,Potato,Ambient,0.3,0.4,15
+Jalander,Potato,Warehouse,0.5,0.24,45
+Jalander,Potato,Cold_Storage,1.2,0.08,120
+Jawari,Bajra(Pearl Millet/Cumbu),Ambient,0.1,0.05,30
+Jawari,Bajra(Pearl Millet/Cumbu),Warehouse,0.25,0.025,180
+Jawari/Local,Bengal Gram(Gram)(Whole),Ambient,0.1,0.08,30
+Jawari/Local,Bengal Gram(Gram)(Whole),Warehouse,0.25,0.04,180
+Jaya,Paddy(Common),Ambient,0.1,0.05,30
+Jaya,Paddy(Common),Warehouse,0.25,0.025,180
+Jowar ( White),Jowar(Sorghum),Ambient,0.1,0.05,30
+Jowar ( White),Jowar(Sorghum),Warehouse,0.25,0.025,180
+Kempugotu,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Kempugotu,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Keshar,Mango,Ambient,0.6,4.0,4
+Keshar,Mango,Cold_Storage,4.0,1.2,14
+Knool Khol,Knool Khol,Ambient,0.5,2.0,6
+Knool Khol,Knool Khol,Cold_Storage,3.0,0.5,25
+Ladies Finger,Ladies Finger,Ambient,0.6,5.0,3
+Ladies Finger,Ladies Finger,Cold_Storage,3.5,1.25,12
+Leafy Vegetables,Leafy Vegetable,Ambient,0.5,10.0,2
+Leafy Vegetables,Leafy Vegetable,Cold_Storage,4.0,3.0,7
+Lime,Lime,Ambient,0.6,2.5,4
+Lime,Lime,Cold_Storage,4.0,0.75,14
+Local,Bajra(Pearl Millet/Cumbu),Ambient,0.1,0.05,30
+Local,Bajra(Pearl Millet/Cumbu),Warehouse,0.25,0.025,180
+Local,Barley(Jau),Ambient,0.1,0.05,30
+Local,Barley(Jau),Warehouse,0.25,0.025,180
+Local,Cauliflower,Ambient,0.6,5.0,3
+Local,Cauliflower,Cold_Storage,3.5,1.25,12
+Local,Coriander(Leaves),Ambient,0.5,10.0,2
+Local,Coriander(Leaves),Cold_Storage,4.0,3.0,7
+Local,Dry Chillies,Ambient,0.1,0.1,30
+Local,Dry Chillies,Warehouse,0.25,0.05,180
+Local,Dry Chillies,Cold_Storage,1.5,0.03,270
+Local,Jowar(Sorghum),Ambient,0.1,0.05,30
+Local,Jowar(Sorghum),Warehouse,0.25,0.025,180
+Local,Maize,Ambient,0.1,0.05,30
+Local,Maize,Warehouse,0.25,0.025,180
+Local,Onion,Ambient,0.3,0.6,15
+Local,Onion,Warehouse,0.5,0.36,45
+Local,Onion,Cold_Storage,1.2,0.12,120
+Local,Potato,Ambient,0.3,0.4,15
+Local,Potato,Warehouse,0.5,0.24,45
+Local,Potato,Cold_Storage,1.2,0.08,120
+Local,Ragi(Finger Millet),Ambient,0.1,0.05,30
+Local,Ragi(Finger Millet),Warehouse,0.25,0.025,180
+Local,Sunflower,Ambient,0.1,0.1,30
+Local,Sunflower,Warehouse,0.25,0.05,180
+Local,Turmeric,Ambient,0.1,0.1,30
+Local,Turmeric,Warehouse,0.25,0.05,180
+Local,Turmeric,Cold_Storage,1.5,0.03,270
+Local,Wheat,Ambient,0.1,0.05,30
+Local,Wheat,Warehouse,0.25,0.025,180
+Local (Whole),Green Gram(Moong)(Whole),Ambient,0.1,0.08,30
+Local (Whole),Green Gram(Moong)(Whole),Warehouse,0.25,0.04,180
+Local(Raw),Cashewnuts,Ambient,0.1,0.1,30
+Local(Raw),Cashewnuts,Warehouse,0.25,0.05,180
+Malabar,Black pepper,Ambient,0.1,0.1,30
+Malabar,Black pepper,Warehouse,0.25,0.05,180
+Malabar,Black pepper,Cold_Storage,1.5,0.03,270
+Mango,Mango,Ambient,0.6,4.0,4
+Mango,Mango,Cold_Storage,4.0,1.2,14
+Mango - Raw-Ripe,Mango (Raw-Ripe),Ambient,0.6,4.0,4
+Mango - Raw-Ripe,Mango (Raw-Ripe),Cold_Storage,4.0,1.2,14
+Masuri,Rice,Ambient,0.1,0.05,30
+Masuri,Rice,Warehouse,0.25,0.025,180
+Medium,Banana,Ambient,0.6,4.0,4
+Medium,Banana,Cold_Storage,4.0,1.2,14
+Medium,Copra,Ambient,0.1,0.1,30
+Medium,Copra,Warehouse,0.25,0.05,180
+Medium,Ragi(Finger Millet),Ambient,0.1,0.05,30
+Medium,Ragi(Finger Millet),Warehouse,0.25,0.025,180
+Medium,Rice,Ambient,0.1,0.05,30
+Medium,Rice,Warehouse,0.25,0.025,180
+Medium,Soapnut(Antawala/Retha),Ambient,0.1,0.1,30
+Medium,Soapnut(Antawala/Retha),Warehouse,0.25,0.05,180
+Medium Fine,Ragi(Finger Millet),Ambient,0.1,0.05,30
+Medium Fine,Ragi(Finger Millet),Warehouse,0.25,0.025,180
+Methiseeds,Methi Seeds,Ambient,0.1,0.1,30
+Methiseeds,Methi Seeds,Warehouse,0.25,0.05,180
+Methiseeds,Methi Seeds,Cold_Storage,1.5,0.03,270
+Mudde,Gur(Jaggery),Ambient,0.1,0.15,30
+Mudde,Gur(Jaggery),Warehouse,0.25,0.075,120
+Nati,Mango,Ambient,0.6,4.0,4
+Nati,Mango,Cold_Storage,4.0,1.2,14
+Natte,Groundnut,Ambient,0.1,0.1,30
+Natte,Groundnut,Warehouse,0.25,0.05,180
+Navane Hybrid,Foxtail Millet(Navane),Ambient,0.1,0.05,30
+Navane Hybrid,Foxtail Millet(Navane),Warehouse,0.25,0.025,180
+Neelam,Mango,Ambient,0.6,4.0,4
+Neelam,Mango,Cold_Storage,4.0,1.2,14
+Neem Seed,Neem Seed,Ambient,0.1,0.1,30
+Neem Seed,Neem Seed,Warehouse,0.25,0.05,180
+Onion,Onion,Ambient,0.3,0.6,15
+Onion,Onion,Warehouse,0.5,0.36,45
+Onion,Onion,Cold_Storage,1.2,0.12,120
+Other,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Other,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Other,Bengal Gram(Gram)(Whole),Ambient,0.1,0.08,30
+Other,Bengal Gram(Gram)(Whole),Warehouse,0.25,0.04,180
+Other,Black Gram (Urd Beans)(Whole),Ambient,0.1,0.08,30
+Other,Black Gram (Urd Beans)(Whole),Warehouse,0.25,0.04,180
+Other,Brinjal,Ambient,0.6,5.0,3
+Other,Brinjal,Cold_Storage,3.5,1.25,12
+Other,Carrot,Ambient,0.5,2.0,6
+Other,Carrot,Cold_Storage,3.0,0.5,25
+Other,Chili Red,Ambient,0.1,0.1,30
+Other,Chili Red,Warehouse,0.25,0.05,180
+Other,Chili Red,Cold_Storage,1.5,0.03,270
+Other,Chrysanthemum(Loose),Ambient,0.5,12.0,2
+Other,Chrysanthemum(Loose),Cold_Storage,4.0,3.6,7
+Other,Coconut,Ambient,0.1,0.2,30
+Other,Coconut,Warehouse,0.25,0.1,180
+Other,Copra,Ambient,0.1,0.1,30
+Other,Copra,Warehouse,0.25,0.05,180
+Other,Cotton,Ambient,0.1,0.03,30
+Other,Cotton,Warehouse,0.25,0.015,180
+Other,Dry Chillies,Ambient,0.1,0.1,30
+Other,Dry Chillies,Warehouse,0.25,0.05,180
+Other,Dry Chillies,Cold_Storage,1.5,0.03,270
+Other,Duster Beans,Ambient,0.6,5.0,3
+Other,Duster Beans,Cold_Storage,3.5,1.25,12
+Other,Foxtail Millet(Navane),Ambient,0.1,0.05,30
+Other,Foxtail Millet(Navane),Warehouse,0.25,0.025,180
+Other,Ginger(Dry),Ambient,0.1,0.1,30
+Other,Ginger(Dry),Warehouse,0.25,0.05,180
+Other,Ginger(Dry),Cold_Storage,1.5,0.03,270
+Other,Groundnut,Ambient,0.1,0.1,30
+Other,Groundnut,Warehouse,0.25,0.05,180
+Other,Gur(Jaggery),Ambient,0.1,0.15,30
+Other,Gur(Jaggery),Warehouse,0.25,0.075,120
+Other,Jaggery,Ambient,0.1,0.15,30
+Other,Jaggery,Warehouse,0.25,0.075,120
+Other,Lint,Ambient,0.1,0.03,30
+Other,Lint,Warehouse,0.25,0.015,180
+Other,Mango,Ambient,0.6,4.0,4
+Other,Mango,Cold_Storage,4.0,1.2,14
+Other,Marigold(Calcutta),Ambient,0.5,12.0,2
+Other,Marigold(Calcutta),Cold_Storage,4.0,3.6,7
+Other,Millets,Ambient,0.1,0.05,30
+Other,Millets,Warehouse,0.25,0.025,180
+Other,Mustard,Ambient,0.1,0.1,30
+Other,Mustard,Warehouse,0.25,0.05,180
+Other,Onion,Ambient,0.3,0.6,15
+Other,Onion,Warehouse,0.5,0.36,45
+Other,Onion,Cold_Storage,1.2,0.12,120
+Other,Potato,Ambient,0.3,0.4,15
+Other,Potato,Warehouse,0.5,0.24,45
+Other,Potato,Cold_Storage,1.2,0.08,120
+Other,Ragi(Finger Millet),Ambient,0.1,0.05,30
+Other,Ragi(Finger Millet),Warehouse,0.25,0.025,180
+Other,Rice,Ambient,0.1,0.05,30
+Other,Rice,Warehouse,0.25,0.025,180
+Other,Rose(Loose)),Ambient,0.5,12.0,2
+Other,Rose(Loose)),Cold_Storage,4.0,3.6,7
+Other,Soapnut(Antawala/Retha),Ambient,0.1,0.1,30
+Other,Soapnut(Antawala/Retha),Warehouse,0.25,0.05,180
+Other,Sunflower,Ambient,0.1,0.1,30
+Other,Sunflower,Warehouse,0.25,0.05,180
+Other,Wheat,Ambient,0.1,0.05,30
+Other,Wheat,Warehouse,0.25,0.025,180
+Pachha Bale,Banana,Ambient,0.6,4.0,4
+Pachha Bale,Banana,Cold_Storage,4.0,1.2,14
+Paddy,Paddy(Common),Ambient,0.1,0.05,30
+Paddy,Paddy(Common),Warehouse,0.25,0.025,180
+Paddy Medium,Paddy(Common),Ambient,0.1,0.05,30
+Paddy Medium,Paddy(Common),Warehouse,0.25,0.025,180
+Paddy fine,Paddy(Common),Ambient,0.1,0.05,30
+Paddy fine,Paddy(Common),Warehouse,0.25,0.025,180
+Papaya,Papaya,Ambient,0.6,4.0,4
+Papaya,Papaya,Cold_Storage,4.0,1.2,14
+Peas Wet,Peas Wet,Ambient,0.6,5.0,3
+Peas Wet,Peas Wet,Cold_Storage,3.5,1.25,12
+Pomogranate,Pomegranate,Ambient,0.6,4.0,4
+Pomogranate,Pomegranate,Cold_Storage,4.0,1.2,14
+Popcorn,Maize,Ambient,0.1,0.05,30
+Popcorn,Maize,Warehouse,0.25,0.025,180
+Potato,Potato,Ambient,0.3,0.4,15
+Potato,Potato,Warehouse,0.5,0.24,45
+Potato,Potato,Cold_Storage,1.2,0.08,120
+Pro Agro 4212,Maize,Ambient,0.1,0.05,30
+Pro Agro 4212,Maize,Warehouse,0.25,0.025,180
+Pusa Basmati Raw (Old),Rice,Ambient,0.1,0.05,30
+Pusa Basmati Raw (Old),Rice,Warehouse,0.25,0.025,180
+Raddish,Raddish,Ambient,0.5,2.0,6
+Raddish,Raddish,Cold_Storage,3.0,0.5,25
+Rajgiri,Mango,Ambient,0.6,4.0,4
+Rajgiri,Mango,Cold_Storage,4.0,1.2,14
+Rashi,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Rashi,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Raspuri,Mango,Ambient,0.6,4.0,4
+Raspuri,Mango,Cold_Storage,4.0,1.2,14
+Red,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+Red,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180
+Red,Ragi(Finger Millet),Ambient,0.1,0.05,30
+Red,Ragi(Finger Millet),Warehouse,0.25,0.025,180
+Red,Red gram/Arhar/Tur(whole),Ambient,0.1,0.08,30
+Red,Red gram/Arhar/Tur(whole),Warehouse,0.25,0.04,180
+Ridgeguard(Tori),Ridgeguard(Tori),Ambient,0.6,5.0,3
+Ridgeguard(Tori),Ridgeguard(Tori),Cold_Storage,3.5,1.25,12
+Round,Brinjal,Ambient,0.6,5.0,3
+Round,Brinjal,Cold_Storage,3.5,1.25,12
+Round/Long,Brinjal,Ambient,0.6,5.0,3
+Round/Long,Brinjal,Cold_Storage,3.5,1.25,12
+Sajje,Sajje,Ambient,0.1,0.05,30
+Sajje,Sajje,Warehouse,0.25,0.025,180
+Same/Savi Local,Same/Savi,Ambient,0.1,0.05,30
+Same/Savi Local,Same/Savi,Warehouse,0.25,0.025,180
+Sarbati Raw,Rice,Ambient,0.1,0.05,30
+Sarbati Raw,Rice,Warehouse,0.25,0.025,180
+Seemebadanekai,Seemebadnekai,Ambient,0.5,2.0,6
+Seemebadanekai,Seemebadnekai,Cold_Storage,3.0,0.5,25
+Small,Coconut,Ambient,0.1,0.2,30
+Small,Coconut,Warehouse,0.25,0.1,180
+Small,Copra,Ambient,0.1,0.1,30
+Small,Copra,Warehouse,0.25,0.05,180
+Snakeguard,Snakeguard,Ambient,0.6,5.0,3
+Snakeguard,Snakeguard,Cold_Storage,3.5,1.25,12
+Sona,Paddy(Common),Ambient,0.1,0.05,30
+Sona,Paddy(Common),Warehouse,0.25,0.025,180
+Sona,Rice,Ambient,0.1,0.05,30
+Sona,Rice,Warehouse,0.25,0.025,180
+Sona Fine,Rice,Ambient,0.1,0.05,30
+Sona Fine,Rice,Warehouse,0.25,0.025,180
+Sunflower,Sunflower,Ambient,0.1,0.1,30
+Sunflower,Sunflower,Warehouse,0.25,0.05,180
+Super Fine,Wheat,Ambient,0.1,0.05,30
+Super Fine,Wheat,Warehouse,0.25,0.025,180
+Suvarnagadde,Suvarna Gadde,Ambient,0.3,0.5,15
+Suvarnagadde,Suvarna Gadde,Warehouse,0.5,0.3,45
+Suvarnagadde,Suvarna Gadde,Cold_Storage,1.2,0.1,120
+Sweet Corn (For Biscuits),Maize,Ambient,0.1,0.05,30
+Sweet Corn (For Biscuits),Maize,Warehouse,0.25,0.025,180
+Sweet Potato,Sweet Potato,Ambient,0.3,0.5,15
+Sweet Potato,Sweet Potato,Warehouse,0.5,0.3,45
+Sweet Potato,Sweet Potato,Cold_Storage,1.2,0.1,120
+Sweet Pumpkin,Sweet Pumpkin,Ambient,0.5,2.0,6
+Sweet Pumpkin,Sweet Pumpkin,Cold_Storage,3.0,0.5,25
+Tamarind Fruit,Tamarind Fruit,Ambient,0.1,0.1,30
+Tamarind Fruit,Tamarind Fruit,Warehouse,0.25,0.05,180
+Tamarind Fruit,Tamarind Fruit,Cold_Storage,1.5,0.03,270
+Tamarind Seed,Tamarind Seed,Ambient,0.1,0.1,30
+Tamarind Seed,Tamarind Seed,Warehouse,0.25,0.05,180
+Tamarind Seed,Tamarind Seed,Cold_Storage,1.5,0.03,270
+Tender Coconut,Tender Coconut,Ambient,0.6,3.0,4
+Tender Coconut,Tender Coconut,Cold_Storage,4.0,0.9,14
+Thogarikai,Thogrikai,Ambient,0.5,2.0,6
+Thogarikai,Thogrikai,Cold_Storage,3.0,0.5,25
+Thondekai,Thondekai,Ambient,0.6,5.0,3
+Thondekai,Thondekai,Cold_Storage,3.5,1.25,12
+Tomato,Tomato,Ambient,0.6,6.0,3
+Tomato,Tomato,Cold_Storage,3.5,1.5,12
+Totapuri,Mango,Ambient,0.6,4.0,4
+Totapuri,Mango,Cold_Storage,4.0,1.2,14
+Turmeric,Turmeric,Ambient,0.1,0.1,30
+Turmeric,Turmeric,Warehouse,0.25,0.05,180
+Turmeric,Turmeric,Cold_Storage,1.5,0.03,270
+Unde,Gur(Jaggery),Ambient,0.1,0.15,30
+Unde,Gur(Jaggery),Warehouse,0.25,0.075,120
+Unde,Jaggery,Ambient,0.1,0.15,30
+Unde,Jaggery,Warehouse,0.25,0.075,120
+Water Melon,Water Melon,Ambient,0.6,4.0,4
+Water Melon,Water Melon,Cold_Storage,4.0,1.2,14
+White,"Sesamum(Sesame,Gingelly,Til)",Ambient,0.1,0.1,30
+White,"Sesamum(Sesame,Gingelly,Til)",Warehouse,0.25,0.05,180
+White Pumpkin,White Pumpkin,Ambient,0.5,2.0,6
+White Pumpkin,White Pumpkin,Cold_Storage,3.0,0.5,25
+Yellow,Jowar(Sorghum),Ambient,0.1,0.05,30
+Yellow,Jowar(Sorghum),Warehouse,0.25,0.025,180
+Yellow,Maize,Ambient,0.1,0.05,30
+Yellow,Maize,Warehouse,0.25,0.025,180
+Yellow,Soyabean,Ambient,0.1,0.1,30
+Yellow,Soyabean,Warehouse,0.25,0.05,180
+api,Arecanut(Betelnut/Supari),Ambient,0.1,0.1,30
+api,Arecanut(Betelnut/Supari),Warehouse,0.25,0.05,180

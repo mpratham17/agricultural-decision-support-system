@@ -1,0 +1,1492 @@
+crop,commodity,distance_from_km,distance_to_km,transport_cost_rs_per_quintal,loading_unloading_rs_per_quintal
+Achhu,Gur(Jaggery),0,25,5.6,5.0
+Achhu,Gur(Jaggery),25,50,16.9,5.0
+Achhu,Gur(Jaggery),50,100,32.1,5.0
+Achhu,Gur(Jaggery),100,150,50.6,5.0
+Achhu,Gur(Jaggery),150,250,76.5,5.0
+Achhu,Gur(Jaggery),250,400,117.0,5.0
+Achhu,Gur(Jaggery),400,600,168.8,5.0
+Achhu,Jaggery,0,25,5.6,5.0
+Achhu,Jaggery,25,50,16.9,5.0
+Achhu,Jaggery,50,100,32.1,5.0
+Achhu,Jaggery,100,150,50.6,5.0
+Achhu,Jaggery,150,250,76.5,5.0
+Achhu,Jaggery,250,400,117.0,5.0
+Achhu,Jaggery,400,600,168.8,5.0
+Alasande Gram,Alasande Gram,0,25,5.2,4.0
+Alasande Gram,Alasande Gram,25,50,15.8,4.0
+Alasande Gram,Alasande Gram,50,100,29.9,4.0
+Alasande Gram,Alasande Gram,100,150,47.2,4.0
+Alasande Gram,Alasande Gram,150,250,71.4,4.0
+Alasande Gram,Alasande Gram,250,400,109.2,4.0
+Alasande Gram,Alasande Gram,400,600,157.5,4.0
+Alsandikai,Alsandikai,0,25,10.0,6.0
+Alsandikai,Alsandikai,25,50,30.0,6.0
+Alsandikai,Alsandikai,50,100,57.0,6.0
+Alsandikai,Alsandikai,100,150,90.0,6.0
+Alsandikai,Alsandikai,150,250,136.0,6.0
+Alsandikai,Alsandikai,250,400,208.0,6.0
+Alsandikai,Alsandikai,400,600,300.0,6.0
+Antawala,Antawala,0,25,5.6,4.0
+Antawala,Antawala,25,50,16.9,4.0
+Antawala,Antawala,50,100,32.1,4.0
+Antawala,Antawala,100,150,50.6,4.0
+Antawala,Antawala,150,250,76.5,4.0
+Antawala,Antawala,250,400,117.0,4.0
+Antawala,Antawala,400,600,168.8,4.0
+Arhar (Whole),Red gram/Arhar/Tur(whole),0,25,5.2,4.0
+Arhar (Whole),Red gram/Arhar/Tur(whole),25,50,15.8,4.0
+Arhar (Whole),Red gram/Arhar/Tur(whole),50,100,29.9,4.0
+Arhar (Whole),Red gram/Arhar/Tur(whole),100,150,47.2,4.0
+Arhar (Whole),Red gram/Arhar/Tur(whole),150,250,71.4,4.0
+Arhar (Whole),Red gram/Arhar/Tur(whole),250,400,109.2,4.0
+Arhar (Whole),Red gram/Arhar/Tur(whole),400,600,157.5,4.0
+Arhar Dal(Tur),Arhar Dal(Tur Dal),0,25,5.2,4.0
+Arhar Dal(Tur),Arhar Dal(Tur Dal),25,50,15.8,4.0
+Arhar Dal(Tur),Arhar Dal(Tur Dal),50,100,29.9,4.0
+Arhar Dal(Tur),Arhar Dal(Tur Dal),100,150,47.2,4.0
+Arhar Dal(Tur),Arhar Dal(Tur Dal),150,250,71.4,4.0
+Arhar Dal(Tur),Arhar Dal(Tur Dal),250,400,109.2,4.0
+Arhar Dal(Tur),Arhar Dal(Tur Dal),400,600,157.5,4.0
+Ashgourd,Ashgourd,0,25,8.8,5.0
+Ashgourd,Ashgourd,25,50,26.2,5.0
+Ashgourd,Ashgourd,50,100,49.9,5.0
+Ashgourd,Ashgourd,100,150,78.8,5.0
+Ashgourd,Ashgourd,150,250,119.0,5.0
+Ashgourd,Ashgourd,250,400,182.0,5.0
+Ashgourd,Ashgourd,400,600,262.5,5.0
+Avare (Whole),Avare Dal,0,25,5.2,4.0
+Avare (Whole),Avare Dal,25,50,15.8,4.0
+Avare (Whole),Avare Dal,50,100,29.9,4.0
+Avare (Whole),Avare Dal,100,150,47.2,4.0
+Avare (Whole),Avare Dal,150,250,71.4,4.0
+Avare (Whole),Avare Dal,250,400,109.2,4.0
+Avare (Whole),Avare Dal,400,600,157.5,4.0
+Average (Whole),Bengal Gram(Gram)(Whole),0,25,5.2,4.0
+Average (Whole),Bengal Gram(Gram)(Whole),25,50,15.8,4.0
+Average (Whole),Bengal Gram(Gram)(Whole),50,100,29.9,4.0
+Average (Whole),Bengal Gram(Gram)(Whole),100,150,47.2,4.0
+Average (Whole),Bengal Gram(Gram)(Whole),150,250,71.4,4.0
+Average (Whole),Bengal Gram(Gram)(Whole),250,400,109.2,4.0
+Average (Whole),Bengal Gram(Gram)(Whole),400,600,157.5,4.0
+Badami,Mango,0,25,10.0,6.0
+Badami,Mango,25,50,30.0,6.0
+Badami,Mango,50,100,57.0,6.0
+Badami,Mango,100,150,90.0,6.0
+Badami,Mango,150,250,136.0,6.0
+Badami,Mango,250,400,208.0,6.0
+Badami,Mango,400,600,300.0,6.0
+Ball,Copra,0,25,5.6,4.0
+Ball,Copra,25,50,16.9,4.0
+Ball,Copra,50,100,32.1,4.0
+Ball,Copra,100,150,50.6,4.0
+Ball,Copra,150,250,76.5,4.0
+Ball,Copra,250,400,117.0,4.0
+Ball,Copra,400,600,168.8,4.0
+Banana - Green,Banana - Green,0,25,10.0,6.0
+Banana - Green,Banana - Green,25,50,30.0,6.0
+Banana - Green,Banana - Green,50,100,57.0,6.0
+Banana - Green,Banana - Green,100,150,90.0,6.0
+Banana - Green,Banana - Green,150,250,136.0,6.0
+Banana - Green,Banana - Green,250,400,208.0,6.0
+Banana - Green,Banana - Green,400,600,300.0,6.0
+Beans (Whole),Beans,0,25,10.0,6.0
+Beans (Whole),Beans,25,50,30.0,6.0
+Beans (Whole),Beans,50,100,57.0,6.0
+Beans (Whole),Beans,100,150,90.0,6.0
+Beans (Whole),Beans,150,250,136.0,6.0
+Beans (Whole),Beans,250,400,208.0,6.0
+Beans (Whole),Beans,400,600,300.0,6.0
+Beelary-Red,Onion,0,25,6.9,5.0
+Beelary-Red,Onion,25,50,20.6,5.0
+Beelary-Red,Onion,50,100,39.2,5.0
+Beelary-Red,Onion,100,150,61.9,5.0
+Beelary-Red,Onion,150,250,93.5,5.0
+Beelary-Red,Onion,250,400,143.0,5.0
+Beelary-Red,Onion,400,600,206.2,5.0
+Beetroot,Beetroot,0,25,8.8,5.0
+Beetroot,Beetroot,25,50,26.2,5.0
+Beetroot,Beetroot,50,100,49.9,5.0
+Beetroot,Beetroot,100,150,78.8,5.0
+Beetroot,Beetroot,150,250,119.0,5.0
+Beetroot,Beetroot,250,400,182.0,5.0
+Beetroot,Beetroot,400,600,262.5,5.0
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),0,25,5.2,4.0
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),25,50,15.8,4.0
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),50,100,29.9,4.0
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),100,150,47.2,4.0
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),150,250,71.4,4.0
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),250,400,109.2,4.0
+Bengal Gram Dal,Bengal Gram Dal (Chana Dal),400,600,157.5,4.0
+Bette,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Bette,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Bette,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Bette,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Bette,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Bette,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Bette,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Bhindi,Bhindi(Ladies Finger),0,25,10.0,6.0
+Bhindi,Bhindi(Ladies Finger),25,50,30.0,6.0
+Bhindi,Bhindi(Ladies Finger),50,100,57.0,6.0
+Bhindi,Bhindi(Ladies Finger),100,150,90.0,6.0
+Bhindi,Bhindi(Ladies Finger),150,250,136.0,6.0
+Bhindi,Bhindi(Ladies Finger),250,400,208.0,6.0
+Bhindi,Bhindi(Ladies Finger),400,600,300.0,6.0
+Big (With Shell),Groundnut,0,25,5.6,4.0
+Big (With Shell),Groundnut,25,50,16.9,4.0
+Big (With Shell),Groundnut,50,100,32.1,4.0
+Big (With Shell),Groundnut,100,150,50.6,4.0
+Big (With Shell),Groundnut,150,250,76.5,4.0
+Big (With Shell),Groundnut,250,400,117.0,4.0
+Big (With Shell),Groundnut,400,600,168.8,4.0
+Bitter Gourd,Bitter gourd,0,25,10.0,6.0
+Bitter Gourd,Bitter gourd,25,50,30.0,6.0
+Bitter Gourd,Bitter gourd,50,100,57.0,6.0
+Bitter Gourd,Bitter gourd,100,150,90.0,6.0
+Bitter Gourd,Bitter gourd,150,250,136.0,6.0
+Bitter Gourd,Bitter gourd,250,400,208.0,6.0
+Bitter Gourd,Bitter gourd,400,600,300.0,6.0
+Black,Grapes,0,25,10.0,6.0
+Black,Grapes,25,50,30.0,6.0
+Black,Grapes,50,100,57.0,6.0
+Black,Grapes,100,150,90.0,6.0
+Black,Grapes,150,250,136.0,6.0
+Black,Grapes,250,400,208.0,6.0
+Black,Grapes,400,600,300.0,6.0
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),0,25,5.2,4.0
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),25,50,15.8,4.0
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),50,100,29.9,4.0
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),100,150,47.2,4.0
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),150,250,71.4,4.0
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),250,400,109.2,4.0
+Black Gram (Whole),Black Gram (Urd Beans)(Whole),400,600,157.5,4.0
+Black Gram Dal,Black Gram Dal (Urd Dal),0,25,5.2,4.0
+Black Gram Dal,Black Gram Dal (Urd Dal),25,50,15.8,4.0
+Black Gram Dal,Black Gram Dal (Urd Dal),50,100,29.9,4.0
+Black Gram Dal,Black Gram Dal (Urd Dal),100,150,47.2,4.0
+Black Gram Dal,Black Gram Dal (Urd Dal),150,250,71.4,4.0
+Black Gram Dal,Black Gram Dal (Urd Dal),250,400,109.2,4.0
+Black Gram Dal,Black Gram Dal (Urd Dal),400,600,157.5,4.0
+Black Pepper,Black pepper,0,25,5.6,4.5
+Black Pepper,Black pepper,25,50,16.9,4.5
+Black Pepper,Black pepper,50,100,32.1,4.5
+Black Pepper,Black pepper,100,150,50.6,4.5
+Black Pepper,Black pepper,150,250,76.5,4.5
+Black Pepper,Black pepper,250,400,117.0,4.5
+Black Pepper,Black pepper,400,600,168.8,4.5
+Boiled Rice,Rice,0,25,5.0,4.0
+Boiled Rice,Rice,25,50,15.0,4.0
+Boiled Rice,Rice,50,100,28.5,4.0
+Boiled Rice,Rice,100,150,45.0,4.0
+Boiled Rice,Rice,150,250,68.0,4.0
+Boiled Rice,Rice,250,400,104.0,4.0
+Boiled Rice,Rice,400,600,150.0,4.0
+Bottle Gourd,Bottle gourd,0,25,8.8,5.0
+Bottle Gourd,Bottle gourd,25,50,26.2,5.0
+Bottle Gourd,Bottle gourd,50,100,49.9,5.0
+Bottle Gourd,Bottle gourd,100,150,78.8,5.0
+Bottle Gourd,Bottle gourd,150,250,119.0,5.0
+Bottle Gourd,Bottle gourd,250,400,182.0,5.0
+Bottle Gourd,Bottle gourd,400,600,262.5,5.0
+Brinjal,Brinjal,0,25,10.0,6.0
+Brinjal,Brinjal,25,50,30.0,6.0
+Brinjal,Brinjal,50,100,57.0,6.0
+Brinjal,Brinjal,100,150,90.0,6.0
+Brinjal,Brinjal,150,250,136.0,6.0
+Brinjal,Brinjal,250,400,208.0,6.0
+Brinjal,Brinjal,400,600,300.0,6.0
+Broken Rice,Rice,0,25,5.0,4.0
+Broken Rice,Rice,25,50,15.0,4.0
+Broken Rice,Rice,50,100,28.5,4.0
+Broken Rice,Rice,100,150,45.0,4.0
+Broken Rice,Rice,150,250,68.0,4.0
+Broken Rice,Rice,250,400,104.0,4.0
+Broken Rice,Rice,400,600,150.0,4.0
+Bullar-W,Bullar,0,25,8.8,5.0
+Bullar-W,Bullar,25,50,26.2,5.0
+Bullar-W,Bullar,50,100,49.9,5.0
+Bullar-W,Bullar,100,150,78.8,5.0
+Bullar-W,Bullar,150,250,119.0,5.0
+Bullar-W,Bullar,250,400,182.0,5.0
+Bullar-W,Bullar,400,600,262.5,5.0
+Bunch Beans,Bunch Beans,0,25,10.0,6.0
+Bunch Beans,Bunch Beans,25,50,30.0,6.0
+Bunch Beans,Bunch Beans,50,100,57.0,6.0
+Bunch Beans,Bunch Beans,100,150,90.0,6.0
+Bunch Beans,Bunch Beans,150,250,136.0,6.0
+Bunch Beans,Bunch Beans,250,400,208.0,6.0
+Bunch Beans,Bunch Beans,400,600,300.0,6.0
+Byadgi,Dry Chillies,0,25,5.6,4.5
+Byadgi,Dry Chillies,25,50,16.9,4.5
+Byadgi,Dry Chillies,50,100,32.1,4.5
+Byadgi,Dry Chillies,100,150,50.6,4.5
+Byadgi,Dry Chillies,150,250,76.5,4.5
+Byadgi,Dry Chillies,250,400,117.0,4.5
+Byadgi,Dry Chillies,400,600,168.8,4.5
+Cabbage,Cabbage,0,25,8.8,5.0
+Cabbage,Cabbage,25,50,26.2,5.0
+Cabbage,Cabbage,50,100,49.9,5.0
+Cabbage,Cabbage,100,150,78.8,5.0
+Cabbage,Cabbage,150,250,119.0,5.0
+Cabbage,Cabbage,250,400,182.0,5.0
+Cabbage,Cabbage,400,600,262.5,5.0
+Capsicum,Capsicum,0,25,10.0,6.0
+Capsicum,Capsicum,25,50,30.0,6.0
+Capsicum,Capsicum,50,100,57.0,6.0
+Capsicum,Capsicum,100,150,90.0,6.0
+Capsicum,Capsicum,150,250,136.0,6.0
+Capsicum,Capsicum,250,400,208.0,6.0
+Capsicum,Capsicum,400,600,300.0,6.0
+Carrot,Carrot,0,25,8.8,5.0
+Carrot,Carrot,25,50,26.2,5.0
+Carrot,Carrot,50,100,49.9,5.0
+Carrot,Carrot,100,150,78.8,5.0
+Carrot,Carrot,150,250,119.0,5.0
+Carrot,Carrot,250,400,182.0,5.0
+Carrot,Carrot,400,600,262.5,5.0
+Castor seed,Castor Seed,0,25,5.6,4.0
+Castor seed,Castor Seed,25,50,16.9,4.0
+Castor seed,Castor Seed,50,100,32.1,4.0
+Castor seed,Castor Seed,100,150,50.6,4.0
+Castor seed,Castor Seed,150,250,76.5,4.0
+Castor seed,Castor Seed,250,400,117.0,4.0
+Castor seed,Castor Seed,400,600,168.8,4.0
+Cauliflower,Cauliflower,0,25,10.0,6.0
+Cauliflower,Cauliflower,25,50,30.0,6.0
+Cauliflower,Cauliflower,50,100,57.0,6.0
+Cauliflower,Cauliflower,100,150,90.0,6.0
+Cauliflower,Cauliflower,150,250,136.0,6.0
+Cauliflower,Cauliflower,250,400,208.0,6.0
+Cauliflower,Cauliflower,400,600,300.0,6.0
+Chali,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Chali,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Chali,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Chali,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Chali,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Chali,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Chali,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Chapparada Avarekai,Chapparad Avare,0,25,10.0,6.0
+Chapparada Avarekai,Chapparad Avare,25,50,30.0,6.0
+Chapparada Avarekai,Chapparad Avare,50,100,57.0,6.0
+Chapparada Avarekai,Chapparad Avare,100,150,90.0,6.0
+Chapparada Avarekai,Chapparad Avare,150,250,136.0,6.0
+Chapparada Avarekai,Chapparad Avare,250,400,208.0,6.0
+Chapparada Avarekai,Chapparad Avare,400,600,300.0,6.0
+Chennangi Dal,Chennangi Dal,0,25,5.2,4.0
+Chennangi Dal,Chennangi Dal,25,50,15.8,4.0
+Chennangi Dal,Chennangi Dal,50,100,29.9,4.0
+Chennangi Dal,Chennangi Dal,100,150,47.2,4.0
+Chennangi Dal,Chennangi Dal,150,250,71.4,4.0
+Chennangi Dal,Chennangi Dal,250,400,109.2,4.0
+Chennangi Dal,Chennangi Dal,400,600,157.5,4.0
+Chilly Capsicum,Chilly Capsicum,0,25,10.0,6.0
+Chilly Capsicum,Chilly Capsicum,25,50,30.0,6.0
+Chilly Capsicum,Chilly Capsicum,50,100,57.0,6.0
+Chilly Capsicum,Chilly Capsicum,100,150,90.0,6.0
+Chilly Capsicum,Chilly Capsicum,150,250,136.0,6.0
+Chilly Capsicum,Chilly Capsicum,250,400,208.0,6.0
+Chilly Capsicum,Chilly Capsicum,400,600,300.0,6.0
+Churu,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Churu,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Churu,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Churu,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Churu,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Churu,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Churu,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Coarse,Rice,0,25,5.0,4.0
+Coarse,Rice,25,50,15.0,4.0
+Coarse,Rice,50,100,28.5,4.0
+Coarse,Rice,100,150,45.0,4.0
+Coarse,Rice,150,250,68.0,4.0
+Coarse,Rice,250,400,104.0,4.0
+Coarse,Rice,400,600,150.0,4.0
+Coarse (I.R.20),Rice,0,25,5.0,4.0
+Coarse (I.R.20),Rice,25,50,15.0,4.0
+Coarse (I.R.20),Rice,50,100,28.5,4.0
+Coarse (I.R.20),Rice,100,150,45.0,4.0
+Coarse (I.R.20),Rice,150,250,68.0,4.0
+Coarse (I.R.20),Rice,250,400,104.0,4.0
+Coarse (I.R.20),Rice,400,600,150.0,4.0
+Coconut,Coconut,0,25,5.6,4.0
+Coconut,Coconut,25,50,16.9,4.0
+Coconut,Coconut,50,100,32.1,4.0
+Coconut,Coconut,100,150,50.6,4.0
+Coconut,Coconut,150,250,76.5,4.0
+Coconut,Coconut,250,400,117.0,4.0
+Coconut,Coconut,400,600,168.8,4.0
+Common,Cummin Seed(Jeera),0,25,5.6,4.5
+Common,Cummin Seed(Jeera),25,50,16.9,4.5
+Common,Cummin Seed(Jeera),50,100,32.1,4.5
+Common,Cummin Seed(Jeera),100,150,50.6,4.5
+Common,Cummin Seed(Jeera),150,250,76.5,4.5
+Common,Cummin Seed(Jeera),250,400,117.0,4.5
+Common,Cummin Seed(Jeera),400,600,168.8,4.5
+Copra,Copra,0,25,5.6,4.0
+Copra,Copra,25,50,16.9,4.0
+Copra,Copra,50,100,32.1,4.0
+Copra,Copra,100,150,50.6,4.0
+Copra,Copra,150,250,76.5,4.0
+Copra,Copra,250,400,117.0,4.0
+Copra,Copra,400,600,168.8,4.0
+Coriander,Coriander(Leaves),0,25,11.2,6.0
+Coriander,Coriander(Leaves),25,50,33.8,6.0
+Coriander,Coriander(Leaves),50,100,64.1,6.0
+Coriander,Coriander(Leaves),100,150,101.2,6.0
+Coriander,Coriander(Leaves),150,250,153.0,6.0
+Coriander,Coriander(Leaves),250,400,234.0,6.0
+Coriander,Coriander(Leaves),400,600,337.5,6.0
+Coriander Seed,Corriander seed,0,25,5.6,4.5
+Coriander Seed,Corriander seed,25,50,16.9,4.5
+Coriander Seed,Corriander seed,50,100,32.1,4.5
+Coriander Seed,Corriander seed,100,150,50.6,4.5
+Coriander Seed,Corriander seed,150,250,76.5,4.5
+Coriander Seed,Corriander seed,250,400,117.0,4.5
+Coriander Seed,Corriander seed,400,600,168.8,4.5
+Cowpea (Veg),Cowpea(Veg),0,25,10.0,6.0
+Cowpea (Veg),Cowpea(Veg),25,50,30.0,6.0
+Cowpea (Veg),Cowpea(Veg),50,100,57.0,6.0
+Cowpea (Veg),Cowpea(Veg),100,150,90.0,6.0
+Cowpea (Veg),Cowpea(Veg),150,250,136.0,6.0
+Cowpea (Veg),Cowpea(Veg),250,400,208.0,6.0
+Cowpea (Veg),Cowpea(Veg),400,600,300.0,6.0
+Cowpea (Whole),Cowpea (Lobia/Karamani),0,25,5.2,4.0
+Cowpea (Whole),Cowpea (Lobia/Karamani),25,50,15.8,4.0
+Cowpea (Whole),Cowpea (Lobia/Karamani),50,100,29.9,4.0
+Cowpea (Whole),Cowpea (Lobia/Karamani),100,150,47.2,4.0
+Cowpea (Whole),Cowpea (Lobia/Karamani),150,250,71.4,4.0
+Cowpea (Whole),Cowpea (Lobia/Karamani),250,400,109.2,4.0
+Cowpea (Whole),Cowpea (Lobia/Karamani),400,600,157.5,4.0
+Cucumbar,Cucumbar(Kheera),0,25,10.0,6.0
+Cucumbar,Cucumbar(Kheera),25,50,30.0,6.0
+Cucumbar,Cucumbar(Kheera),50,100,57.0,6.0
+Cucumbar,Cucumbar(Kheera),100,150,90.0,6.0
+Cucumbar,Cucumbar(Kheera),150,250,136.0,6.0
+Cucumbar,Cucumbar(Kheera),250,400,208.0,6.0
+Cucumbar,Cucumbar(Kheera),400,600,300.0,6.0
+Drumstick,Drumstick,0,25,10.0,6.0
+Drumstick,Drumstick,25,50,30.0,6.0
+Drumstick,Drumstick,50,100,57.0,6.0
+Drumstick,Drumstick,100,150,90.0,6.0
+Drumstick,Drumstick,150,250,136.0,6.0
+Drumstick,Drumstick,250,400,208.0,6.0
+Drumstick,Drumstick,400,600,300.0,6.0
+Dry Grapes,Dry Grapes,0,25,7.5,4.5
+Dry Grapes,Dry Grapes,25,50,22.5,4.5
+Dry Grapes,Dry Grapes,50,100,42.8,4.5
+Dry Grapes,Dry Grapes,100,150,67.5,4.5
+Dry Grapes,Dry Grapes,150,250,102.0,4.5
+Dry Grapes,Dry Grapes,250,400,156.0,4.5
+Dry Grapes,Dry Grapes,400,600,225.0,4.5
+Elakki Bale,Banana,0,25,10.0,6.0
+Elakki Bale,Banana,25,50,30.0,6.0
+Elakki Bale,Banana,50,100,57.0,6.0
+Elakki Bale,Banana,100,150,90.0,6.0
+Elakki Bale,Banana,150,250,136.0,6.0
+Elakki Bale,Banana,250,400,208.0,6.0
+Elakki Bale,Banana,400,600,300.0,6.0
+Elephant Yam (Suran),Elephant Yam (Suran),0,25,6.9,5.0
+Elephant Yam (Suran),Elephant Yam (Suran),25,50,20.6,5.0
+Elephant Yam (Suran),Elephant Yam (Suran),50,100,39.2,5.0
+Elephant Yam (Suran),Elephant Yam (Suran),100,150,61.9,5.0
+Elephant Yam (Suran),Elephant Yam (Suran),150,250,93.5,5.0
+Elephant Yam (Suran),Elephant Yam (Suran),250,400,143.0,5.0
+Elephant Yam (Suran),Elephant Yam (Suran),400,600,206.2,5.0
+Feeds (Poultry Quality),Ragi(Finger Millet),0,25,5.0,4.0
+Feeds (Poultry Quality),Ragi(Finger Millet),25,50,15.0,4.0
+Feeds (Poultry Quality),Ragi(Finger Millet),50,100,28.5,4.0
+Feeds (Poultry Quality),Ragi(Finger Millet),100,150,45.0,4.0
+Feeds (Poultry Quality),Ragi(Finger Millet),150,250,68.0,4.0
+Feeds (Poultry Quality),Ragi(Finger Millet),250,400,104.0,4.0
+Feeds (Poultry Quality),Ragi(Finger Millet),400,600,150.0,4.0
+Fine,Ragi(Finger Millet),0,25,5.0,4.0
+Fine,Ragi(Finger Millet),25,50,15.0,4.0
+Fine,Ragi(Finger Millet),50,100,28.5,4.0
+Fine,Ragi(Finger Millet),100,150,45.0,4.0
+Fine,Ragi(Finger Millet),150,250,68.0,4.0
+Fine,Ragi(Finger Millet),250,400,104.0,4.0
+Fine,Ragi(Finger Millet),400,600,150.0,4.0
+Fine,Rice,0,25,5.0,4.0
+Fine,Rice,25,50,15.0,4.0
+Fine,Rice,50,100,28.5,4.0
+Fine,Rice,100,150,45.0,4.0
+Fine,Rice,150,250,68.0,4.0
+Fine,Rice,250,400,104.0,4.0
+Fine,Rice,400,600,150.0,4.0
+Garlic,Garlic,0,25,6.9,5.0
+Garlic,Garlic,25,50,20.6,5.0
+Garlic,Garlic,50,100,39.2,5.0
+Garlic,Garlic,100,150,61.9,5.0
+Garlic,Garlic,150,250,93.5,5.0
+Garlic,Garlic,250,400,143.0,5.0
+Garlic,Garlic,400,600,206.2,5.0
+Gejje,Groundnut,0,25,5.6,4.0
+Gejje,Groundnut,25,50,16.9,4.0
+Gejje,Groundnut,50,100,32.1,4.0
+Gejje,Groundnut,100,150,50.6,4.0
+Gejje,Groundnut,150,250,76.5,4.0
+Gejje,Groundnut,250,400,117.0,4.0
+Gejje,Groundnut,400,600,168.8,4.0
+Gorabalu,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Gorabalu,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Gorabalu,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Gorabalu,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Gorabalu,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Gorabalu,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Gorabalu,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Grade-I,Coconut,0,25,5.6,4.0
+Grade-I,Coconut,25,50,16.9,4.0
+Grade-I,Coconut,50,100,32.1,4.0
+Grade-I,Coconut,100,150,50.6,4.0
+Grade-I,Coconut,150,250,76.5,4.0
+Grade-I,Coconut,250,400,117.0,4.0
+Grade-I,Coconut,400,600,168.8,4.0
+Grade-III,Coconut,0,25,5.6,4.0
+Grade-III,Coconut,25,50,16.9,4.0
+Grade-III,Coconut,50,100,32.1,4.0
+Grade-III,Coconut,100,150,50.6,4.0
+Grade-III,Coconut,150,250,76.5,4.0
+Grade-III,Coconut,250,400,117.0,4.0
+Grade-III,Coconut,400,600,168.8,4.0
+Green (Whole),Green Gram(Moong)(Whole),0,25,5.2,4.0
+Green (Whole),Green Gram(Moong)(Whole),25,50,15.8,4.0
+Green (Whole),Green Gram(Moong)(Whole),50,100,29.9,4.0
+Green (Whole),Green Gram(Moong)(Whole),100,150,47.2,4.0
+Green (Whole),Green Gram(Moong)(Whole),150,250,71.4,4.0
+Green (Whole),Green Gram(Moong)(Whole),250,400,109.2,4.0
+Green (Whole),Green Gram(Moong)(Whole),400,600,157.5,4.0
+Green Avare (W),Green Avare (W),0,25,10.0,6.0
+Green Avare (W),Green Avare (W),25,50,30.0,6.0
+Green Avare (W),Green Avare (W),50,100,57.0,6.0
+Green Avare (W),Green Avare (W),100,150,90.0,6.0
+Green Avare (W),Green Avare (W),150,250,136.0,6.0
+Green Avare (W),Green Avare (W),250,400,208.0,6.0
+Green Avare (W),Green Avare (W),400,600,300.0,6.0
+Green Chilly,Green Chilli,0,25,10.0,6.0
+Green Chilly,Green Chilli,25,50,30.0,6.0
+Green Chilly,Green Chilli,50,100,57.0,6.0
+Green Chilly,Green Chilli,100,150,90.0,6.0
+Green Chilly,Green Chilli,150,250,136.0,6.0
+Green Chilly,Green Chilli,250,400,208.0,6.0
+Green Chilly,Green Chilli,400,600,300.0,6.0
+Green Ginger,Ginger(Green),0,25,7.5,5.0
+Green Ginger,Ginger(Green),25,50,22.5,5.0
+Green Ginger,Ginger(Green),50,100,42.8,5.0
+Green Ginger,Ginger(Green),100,150,67.5,5.0
+Green Ginger,Ginger(Green),150,250,102.0,5.0
+Green Ginger,Ginger(Green),250,400,156.0,5.0
+Green Ginger,Ginger(Green),400,600,225.0,5.0
+Green Gram Dal,Green Gram Dal (Moong Dal),0,25,5.2,4.0
+Green Gram Dal,Green Gram Dal (Moong Dal),25,50,15.8,4.0
+Green Gram Dal,Green Gram Dal (Moong Dal),50,100,29.9,4.0
+Green Gram Dal,Green Gram Dal (Moong Dal),100,150,47.2,4.0
+Green Gram Dal,Green Gram Dal (Moong Dal),150,250,71.4,4.0
+Green Gram Dal,Green Gram Dal (Moong Dal),250,400,109.2,4.0
+Green Gram Dal,Green Gram Dal (Moong Dal),400,600,157.5,4.0
+Green Peas,Green Peas,0,25,10.0,6.0
+Green Peas,Green Peas,25,50,30.0,6.0
+Green Peas,Green Peas,50,100,57.0,6.0
+Green Peas,Green Peas,100,150,90.0,6.0
+Green Peas,Green Peas,150,250,136.0,6.0
+Green Peas,Green Peas,250,400,208.0,6.0
+Green Peas,Green Peas,400,600,300.0,6.0
+Ground Nut Seed,Ground Nut Seed,0,25,5.6,4.0
+Ground Nut Seed,Ground Nut Seed,25,50,16.9,4.0
+Ground Nut Seed,Ground Nut Seed,50,100,32.1,4.0
+Ground Nut Seed,Ground Nut Seed,100,150,50.6,4.0
+Ground Nut Seed,Ground Nut Seed,150,250,76.5,4.0
+Ground Nut Seed,Ground Nut Seed,250,400,117.0,4.0
+Ground Nut Seed,Ground Nut Seed,400,600,168.8,4.0
+Hamsa St.,Rice,0,25,5.0,4.0
+Hamsa St.,Rice,25,50,15.0,4.0
+Hamsa St.,Rice,50,100,28.5,4.0
+Hamsa St.,Rice,100,150,45.0,4.0
+Hamsa St.,Rice,150,250,68.0,4.0
+Hamsa St.,Rice,250,400,104.0,4.0
+Hamsa St.,Rice,400,600,150.0,4.0
+Hansa,Paddy(Common),0,25,5.0,4.0
+Hansa,Paddy(Common),25,50,15.0,4.0
+Hansa,Paddy(Common),50,100,28.5,4.0
+Hansa,Paddy(Common),100,150,45.0,4.0
+Hansa,Paddy(Common),150,250,68.0,4.0
+Hansa,Paddy(Common),250,400,104.0,4.0
+Hansa,Paddy(Common),400,600,150.0,4.0
+Hansa,Rice,0,25,5.0,4.0
+Hansa,Rice,25,50,15.0,4.0
+Hansa,Rice,50,100,28.5,4.0
+Hansa,Rice,100,150,45.0,4.0
+Hansa,Rice,150,250,68.0,4.0
+Hansa,Rice,250,400,104.0,4.0
+Hansa,Rice,400,600,150.0,4.0
+Hapus(Alphaso),Mango,0,25,10.0,6.0
+Hapus(Alphaso),Mango,25,50,30.0,6.0
+Hapus(Alphaso),Mango,50,100,57.0,6.0
+Hapus(Alphaso),Mango,100,150,90.0,6.0
+Hapus(Alphaso),Mango,150,250,136.0,6.0
+Hapus(Alphaso),Mango,250,400,208.0,6.0
+Hapus(Alphaso),Mango,400,600,300.0,6.0
+Honge Seed,Honge seed,0,25,5.6,4.0
+Honge Seed,Honge seed,25,50,16.9,4.0
+Honge Seed,Honge seed,50,100,32.1,4.0
+Honge Seed,Honge seed,100,150,50.6,4.0
+Honge Seed,Honge seed,150,250,76.5,4.0
+Honge Seed,Honge seed,250,400,117.0,4.0
+Honge Seed,Honge seed,400,600,168.8,4.0
+Horse gram (Whole),Kulthi(Horse Gram),0,25,5.2,4.0
+Horse gram (Whole),Kulthi(Horse Gram),25,50,15.8,4.0
+Horse gram (Whole),Kulthi(Horse Gram),50,100,29.9,4.0
+Horse gram (Whole),Kulthi(Horse Gram),100,150,47.2,4.0
+Horse gram (Whole),Kulthi(Horse Gram),150,250,71.4,4.0
+Horse gram (Whole),Kulthi(Horse Gram),250,400,109.2,4.0
+Horse gram (Whole),Kulthi(Horse Gram),400,600,157.5,4.0
+Hosur Red,Sweet Potato,0,25,6.9,5.0
+Hosur Red,Sweet Potato,25,50,20.6,5.0
+Hosur Red,Sweet Potato,50,100,39.2,5.0
+Hosur Red,Sweet Potato,100,150,61.9,5.0
+Hosur Red,Sweet Potato,150,250,93.5,5.0
+Hosur Red,Sweet Potato,250,400,143.0,5.0
+Hosur Red,Sweet Potato,400,600,206.2,5.0
+Hybrid,Tomato,0,25,10.0,6.0
+Hybrid,Tomato,25,50,30.0,6.0
+Hybrid,Tomato,50,100,57.0,6.0
+Hybrid,Tomato,100,150,90.0,6.0
+Hybrid,Tomato,150,250,136.0,6.0
+Hybrid,Tomato,250,400,208.0,6.0
+Hybrid,Tomato,400,600,300.0,6.0
+Hybrid/Local,Maize,0,25,5.0,4.0
+Hybrid/Local,Maize,25,50,15.0,4.0
+Hybrid/Local,Maize,50,100,28.5,4.0
+Hybrid/Local,Maize,100,150,45.0,4.0
+Hybrid/Local,Maize,150,250,68.0,4.0
+Hybrid/Local,Maize,250,400,104.0,4.0
+Hybrid/Local,Maize,400,600,150.0,4.0
+I.R.-64,Rice,0,25,5.0,4.0
+I.R.-64,Rice,25,50,15.0,4.0
+I.R.-64,Rice,50,100,28.5,4.0
+I.R.-64,Rice,100,150,45.0,4.0
+I.R.-64,Rice,150,250,68.0,4.0
+I.R.-64,Rice,250,400,104.0,4.0
+I.R.-64,Rice,400,600,150.0,4.0
+IR 20,Rice,0,25,5.0,4.0
+IR 20,Rice,25,50,15.0,4.0
+IR 20,Rice,50,100,28.5,4.0
+IR 20,Rice,100,150,45.0,4.0
+IR 20,Rice,150,250,68.0,4.0
+IR 20,Rice,250,400,104.0,4.0
+IR 20,Rice,400,600,150.0,4.0
+IR 20 Fine Raw,Rice,0,25,5.0,4.0
+IR 20 Fine Raw,Rice,25,50,15.0,4.0
+IR 20 Fine Raw,Rice,50,100,28.5,4.0
+IR 20 Fine Raw,Rice,100,150,45.0,4.0
+IR 20 Fine Raw,Rice,150,250,68.0,4.0
+IR 20 Fine Raw,Rice,250,400,104.0,4.0
+IR 20 Fine Raw,Rice,400,600,150.0,4.0
+J.H.,Cashewnuts,0,25,5.6,4.0
+J.H.,Cashewnuts,25,50,16.9,4.0
+J.H.,Cashewnuts,50,100,32.1,4.0
+J.H.,Cashewnuts,100,150,50.6,4.0
+J.H.,Cashewnuts,150,250,76.5,4.0
+J.H.,Cashewnuts,250,400,117.0,4.0
+J.H.,Cashewnuts,400,600,168.8,4.0
+Jack Fruit,Jack Fruit(Ripe),0,25,10.0,6.0
+Jack Fruit,Jack Fruit(Ripe),25,50,30.0,6.0
+Jack Fruit,Jack Fruit(Ripe),50,100,57.0,6.0
+Jack Fruit,Jack Fruit(Ripe),100,150,90.0,6.0
+Jack Fruit,Jack Fruit(Ripe),150,250,136.0,6.0
+Jack Fruit,Jack Fruit(Ripe),250,400,208.0,6.0
+Jack Fruit,Jack Fruit(Ripe),400,600,300.0,6.0
+Jalander,Potato,0,25,6.9,5.0
+Jalander,Potato,25,50,20.6,5.0
+Jalander,Potato,50,100,39.2,5.0
+Jalander,Potato,100,150,61.9,5.0
+Jalander,Potato,150,250,93.5,5.0
+Jalander,Potato,250,400,143.0,5.0
+Jalander,Potato,400,600,206.2,5.0
+Jawari,Bajra(Pearl Millet/Cumbu),0,25,5.0,4.0
+Jawari,Bajra(Pearl Millet/Cumbu),25,50,15.0,4.0
+Jawari,Bajra(Pearl Millet/Cumbu),50,100,28.5,4.0
+Jawari,Bajra(Pearl Millet/Cumbu),100,150,45.0,4.0
+Jawari,Bajra(Pearl Millet/Cumbu),150,250,68.0,4.0
+Jawari,Bajra(Pearl Millet/Cumbu),250,400,104.0,4.0
+Jawari,Bajra(Pearl Millet/Cumbu),400,600,150.0,4.0
+Jawari/Local,Bengal Gram(Gram)(Whole),0,25,5.2,4.0
+Jawari/Local,Bengal Gram(Gram)(Whole),25,50,15.8,4.0
+Jawari/Local,Bengal Gram(Gram)(Whole),50,100,29.9,4.0
+Jawari/Local,Bengal Gram(Gram)(Whole),100,150,47.2,4.0
+Jawari/Local,Bengal Gram(Gram)(Whole),150,250,71.4,4.0
+Jawari/Local,Bengal Gram(Gram)(Whole),250,400,109.2,4.0
+Jawari/Local,Bengal Gram(Gram)(Whole),400,600,157.5,4.0
+Jaya,Paddy(Common),0,25,5.0,4.0
+Jaya,Paddy(Common),25,50,15.0,4.0
+Jaya,Paddy(Common),50,100,28.5,4.0
+Jaya,Paddy(Common),100,150,45.0,4.0
+Jaya,Paddy(Common),150,250,68.0,4.0
+Jaya,Paddy(Common),250,400,104.0,4.0
+Jaya,Paddy(Common),400,600,150.0,4.0
+Jowar ( White),Jowar(Sorghum),0,25,5.0,4.0
+Jowar ( White),Jowar(Sorghum),25,50,15.0,4.0
+Jowar ( White),Jowar(Sorghum),50,100,28.5,4.0
+Jowar ( White),Jowar(Sorghum),100,150,45.0,4.0
+Jowar ( White),Jowar(Sorghum),150,250,68.0,4.0
+Jowar ( White),Jowar(Sorghum),250,400,104.0,4.0
+Jowar ( White),Jowar(Sorghum),400,600,150.0,4.0
+Kempugotu,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Kempugotu,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Kempugotu,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Kempugotu,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Kempugotu,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Kempugotu,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Kempugotu,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Keshar,Mango,0,25,10.0,6.0
+Keshar,Mango,25,50,30.0,6.0
+Keshar,Mango,50,100,57.0,6.0
+Keshar,Mango,100,150,90.0,6.0
+Keshar,Mango,150,250,136.0,6.0
+Keshar,Mango,250,400,208.0,6.0
+Keshar,Mango,400,600,300.0,6.0
+Knool Khol,Knool Khol,0,25,8.8,5.0
+Knool Khol,Knool Khol,25,50,26.2,5.0
+Knool Khol,Knool Khol,50,100,49.9,5.0
+Knool Khol,Knool Khol,100,150,78.8,5.0
+Knool Khol,Knool Khol,150,250,119.0,5.0
+Knool Khol,Knool Khol,250,400,182.0,5.0
+Knool Khol,Knool Khol,400,600,262.5,5.0
+Ladies Finger,Ladies Finger,0,25,10.0,6.0
+Ladies Finger,Ladies Finger,25,50,30.0,6.0
+Ladies Finger,Ladies Finger,50,100,57.0,6.0
+Ladies Finger,Ladies Finger,100,150,90.0,6.0
+Ladies Finger,Ladies Finger,150,250,136.0,6.0
+Ladies Finger,Ladies Finger,250,400,208.0,6.0
+Ladies Finger,Ladies Finger,400,600,300.0,6.0
+Leafy Vegetables,Leafy Vegetable,0,25,11.2,6.0
+Leafy Vegetables,Leafy Vegetable,25,50,33.8,6.0
+Leafy Vegetables,Leafy Vegetable,50,100,64.1,6.0
+Leafy Vegetables,Leafy Vegetable,100,150,101.2,6.0
+Leafy Vegetables,Leafy Vegetable,150,250,153.0,6.0
+Leafy Vegetables,Leafy Vegetable,250,400,234.0,6.0
+Leafy Vegetables,Leafy Vegetable,400,600,337.5,6.0
+Lime,Lime,0,25,10.0,6.0
+Lime,Lime,25,50,30.0,6.0
+Lime,Lime,50,100,57.0,6.0
+Lime,Lime,100,150,90.0,6.0
+Lime,Lime,150,250,136.0,6.0
+Lime,Lime,250,400,208.0,6.0
+Lime,Lime,400,600,300.0,6.0
+Local,Bajra(Pearl Millet/Cumbu),0,25,5.0,4.0
+Local,Bajra(Pearl Millet/Cumbu),25,50,15.0,4.0
+Local,Bajra(Pearl Millet/Cumbu),50,100,28.5,4.0
+Local,Bajra(Pearl Millet/Cumbu),100,150,45.0,4.0
+Local,Bajra(Pearl Millet/Cumbu),150,250,68.0,4.0
+Local,Bajra(Pearl Millet/Cumbu),250,400,104.0,4.0
+Local,Bajra(Pearl Millet/Cumbu),400,600,150.0,4.0
+Local,Barley(Jau),0,25,5.0,4.0
+Local,Barley(Jau),25,50,15.0,4.0
+Local,Barley(Jau),50,100,28.5,4.0
+Local,Barley(Jau),100,150,45.0,4.0
+Local,Barley(Jau),150,250,68.0,4.0
+Local,Barley(Jau),250,400,104.0,4.0
+Local,Barley(Jau),400,600,150.0,4.0
+Local,Cauliflower,0,25,10.0,6.0
+Local,Cauliflower,25,50,30.0,6.0
+Local,Cauliflower,50,100,57.0,6.0
+Local,Cauliflower,100,150,90.0,6.0
+Local,Cauliflower,150,250,136.0,6.0
+Local,Cauliflower,250,400,208.0,6.0
+Local,Cauliflower,400,600,300.0,6.0
+Local,Coriander(Leaves),0,25,11.2,6.0
+Local,Coriander(Leaves),25,50,33.8,6.0
+Local,Coriander(Leaves),50,100,64.1,6.0
+Local,Coriander(Leaves),100,150,101.2,6.0
+Local,Coriander(Leaves),150,250,153.0,6.0
+Local,Coriander(Leaves),250,400,234.0,6.0
+Local,Coriander(Leaves),400,600,337.5,6.0
+Local,Dry Chillies,0,25,5.6,4.5
+Local,Dry Chillies,25,50,16.9,4.5
+Local,Dry Chillies,50,100,32.1,4.5
+Local,Dry Chillies,100,150,50.6,4.5
+Local,Dry Chillies,150,250,76.5,4.5
+Local,Dry Chillies,250,400,117.0,4.5
+Local,Dry Chillies,400,600,168.8,4.5
+Local,Jowar(Sorghum),0,25,5.0,4.0
+Local,Jowar(Sorghum),25,50,15.0,4.0
+Local,Jowar(Sorghum),50,100,28.5,4.0
+Local,Jowar(Sorghum),100,150,45.0,4.0
+Local,Jowar(Sorghum),150,250,68.0,4.0
+Local,Jowar(Sorghum),250,400,104.0,4.0
+Local,Jowar(Sorghum),400,600,150.0,4.0
+Local,Maize,0,25,5.0,4.0
+Local,Maize,25,50,15.0,4.0
+Local,Maize,50,100,28.5,4.0
+Local,Maize,100,150,45.0,4.0
+Local,Maize,150,250,68.0,4.0
+Local,Maize,250,400,104.0,4.0
+Local,Maize,400,600,150.0,4.0
+Local,Onion,0,25,6.9,5.0
+Local,Onion,25,50,20.6,5.0
+Local,Onion,50,100,39.2,5.0
+Local,Onion,100,150,61.9,5.0
+Local,Onion,150,250,93.5,5.0
+Local,Onion,250,400,143.0,5.0
+Local,Onion,400,600,206.2,5.0
+Local,Potato,0,25,6.9,5.0
+Local,Potato,25,50,20.6,5.0
+Local,Potato,50,100,39.2,5.0
+Local,Potato,100,150,61.9,5.0
+Local,Potato,150,250,93.5,5.0
+Local,Potato,250,400,143.0,5.0
+Local,Potato,400,600,206.2,5.0
+Local,Ragi(Finger Millet),0,25,5.0,4.0
+Local,Ragi(Finger Millet),25,50,15.0,4.0
+Local,Ragi(Finger Millet),50,100,28.5,4.0
+Local,Ragi(Finger Millet),100,150,45.0,4.0
+Local,Ragi(Finger Millet),150,250,68.0,4.0
+Local,Ragi(Finger Millet),250,400,104.0,4.0
+Local,Ragi(Finger Millet),400,600,150.0,4.0
+Local,Sunflower,0,25,5.6,4.0
+Local,Sunflower,25,50,16.9,4.0
+Local,Sunflower,50,100,32.1,4.0
+Local,Sunflower,100,150,50.6,4.0
+Local,Sunflower,150,250,76.5,4.0
+Local,Sunflower,250,400,117.0,4.0
+Local,Sunflower,400,600,168.8,4.0
+Local,Turmeric,0,25,5.6,4.5
+Local,Turmeric,25,50,16.9,4.5
+Local,Turmeric,50,100,32.1,4.5
+Local,Turmeric,100,150,50.6,4.5
+Local,Turmeric,150,250,76.5,4.5
+Local,Turmeric,250,400,117.0,4.5
+Local,Turmeric,400,600,168.8,4.5
+Local,Wheat,0,25,5.0,4.0
+Local,Wheat,25,50,15.0,4.0
+Local,Wheat,50,100,28.5,4.0
+Local,Wheat,100,150,45.0,4.0
+Local,Wheat,150,250,68.0,4.0
+Local,Wheat,250,400,104.0,4.0
+Local,Wheat,400,600,150.0,4.0
+Local (Whole),Green Gram(Moong)(Whole),0,25,5.2,4.0
+Local (Whole),Green Gram(Moong)(Whole),25,50,15.8,4.0
+Local (Whole),Green Gram(Moong)(Whole),50,100,29.9,4.0
+Local (Whole),Green Gram(Moong)(Whole),100,150,47.2,4.0
+Local (Whole),Green Gram(Moong)(Whole),150,250,71.4,4.0
+Local (Whole),Green Gram(Moong)(Whole),250,400,109.2,4.0
+Local (Whole),Green Gram(Moong)(Whole),400,600,157.5,4.0
+Local(Raw),Cashewnuts,0,25,5.6,4.0
+Local(Raw),Cashewnuts,25,50,16.9,4.0
+Local(Raw),Cashewnuts,50,100,32.1,4.0
+Local(Raw),Cashewnuts,100,150,50.6,4.0
+Local(Raw),Cashewnuts,150,250,76.5,4.0
+Local(Raw),Cashewnuts,250,400,117.0,4.0
+Local(Raw),Cashewnuts,400,600,168.8,4.0
+Malabar,Black pepper,0,25,5.6,4.5
+Malabar,Black pepper,25,50,16.9,4.5
+Malabar,Black pepper,50,100,32.1,4.5
+Malabar,Black pepper,100,150,50.6,4.5
+Malabar,Black pepper,150,250,76.5,4.5
+Malabar,Black pepper,250,400,117.0,4.5
+Malabar,Black pepper,400,600,168.8,4.5
+Mango,Mango,0,25,10.0,6.0
+Mango,Mango,25,50,30.0,6.0
+Mango,Mango,50,100,57.0,6.0
+Mango,Mango,100,150,90.0,6.0
+Mango,Mango,150,250,136.0,6.0
+Mango,Mango,250,400,208.0,6.0
+Mango,Mango,400,600,300.0,6.0
+Mango - Raw-Ripe,Mango (Raw-Ripe),0,25,10.0,6.0
+Mango - Raw-Ripe,Mango (Raw-Ripe),25,50,30.0,6.0
+Mango - Raw-Ripe,Mango (Raw-Ripe),50,100,57.0,6.0
+Mango - Raw-Ripe,Mango (Raw-Ripe),100,150,90.0,6.0
+Mango - Raw-Ripe,Mango (Raw-Ripe),150,250,136.0,6.0
+Mango - Raw-Ripe,Mango (Raw-Ripe),250,400,208.0,6.0
+Mango - Raw-Ripe,Mango (Raw-Ripe),400,600,300.0,6.0
+Masuri,Rice,0,25,5.0,4.0
+Masuri,Rice,25,50,15.0,4.0
+Masuri,Rice,50,100,28.5,4.0
+Masuri,Rice,100,150,45.0,4.0
+Masuri,Rice,150,250,68.0,4.0
+Masuri,Rice,250,400,104.0,4.0
+Masuri,Rice,400,600,150.0,4.0
+Medium,Banana,0,25,10.0,6.0
+Medium,Banana,25,50,30.0,6.0
+Medium,Banana,50,100,57.0,6.0
+Medium,Banana,100,150,90.0,6.0
+Medium,Banana,150,250,136.0,6.0
+Medium,Banana,250,400,208.0,6.0
+Medium,Banana,400,600,300.0,6.0
+Medium,Copra,0,25,5.6,4.0
+Medium,Copra,25,50,16.9,4.0
+Medium,Copra,50,100,32.1,4.0
+Medium,Copra,100,150,50.6,4.0
+Medium,Copra,150,250,76.5,4.0
+Medium,Copra,250,400,117.0,4.0
+Medium,Copra,400,600,168.8,4.0
+Medium,Ragi(Finger Millet),0,25,5.0,4.0
+Medium,Ragi(Finger Millet),25,50,15.0,4.0
+Medium,Ragi(Finger Millet),50,100,28.5,4.0
+Medium,Ragi(Finger Millet),100,150,45.0,4.0
+Medium,Ragi(Finger Millet),150,250,68.0,4.0
+Medium,Ragi(Finger Millet),250,400,104.0,4.0
+Medium,Ragi(Finger Millet),400,600,150.0,4.0
+Medium,Rice,0,25,5.0,4.0
+Medium,Rice,25,50,15.0,4.0
+Medium,Rice,50,100,28.5,4.0
+Medium,Rice,100,150,45.0,4.0
+Medium,Rice,150,250,68.0,4.0
+Medium,Rice,250,400,104.0,4.0
+Medium,Rice,400,600,150.0,4.0
+Medium,Soapnut(Antawala/Retha),0,25,5.6,4.0
+Medium,Soapnut(Antawala/Retha),25,50,16.9,4.0
+Medium,Soapnut(Antawala/Retha),50,100,32.1,4.0
+Medium,Soapnut(Antawala/Retha),100,150,50.6,4.0
+Medium,Soapnut(Antawala/Retha),150,250,76.5,4.0
+Medium,Soapnut(Antawala/Retha),250,400,117.0,4.0
+Medium,Soapnut(Antawala/Retha),400,600,168.8,4.0
+Medium Fine,Ragi(Finger Millet),0,25,5.0,4.0
+Medium Fine,Ragi(Finger Millet),25,50,15.0,4.0
+Medium Fine,Ragi(Finger Millet),50,100,28.5,4.0
+Medium Fine,Ragi(Finger Millet),100,150,45.0,4.0
+Medium Fine,Ragi(Finger Millet),150,250,68.0,4.0
+Medium Fine,Ragi(Finger Millet),250,400,104.0,4.0
+Medium Fine,Ragi(Finger Millet),400,600,150.0,4.0
+Methiseeds,Methi Seeds,0,25,5.6,4.5
+Methiseeds,Methi Seeds,25,50,16.9,4.5
+Methiseeds,Methi Seeds,50,100,32.1,4.5
+Methiseeds,Methi Seeds,100,150,50.6,4.5
+Methiseeds,Methi Seeds,150,250,76.5,4.5
+Methiseeds,Methi Seeds,250,400,117.0,4.5
+Methiseeds,Methi Seeds,400,600,168.8,4.5
+Mudde,Gur(Jaggery),0,25,5.6,5.0
+Mudde,Gur(Jaggery),25,50,16.9,5.0
+Mudde,Gur(Jaggery),50,100,32.1,5.0
+Mudde,Gur(Jaggery),100,150,50.6,5.0
+Mudde,Gur(Jaggery),150,250,76.5,5.0
+Mudde,Gur(Jaggery),250,400,117.0,5.0
+Mudde,Gur(Jaggery),400,600,168.8,5.0
+Nati,Mango,0,25,10.0,6.0
+Nati,Mango,25,50,30.0,6.0
+Nati,Mango,50,100,57.0,6.0
+Nati,Mango,100,150,90.0,6.0
+Nati,Mango,150,250,136.0,6.0
+Nati,Mango,250,400,208.0,6.0
+Nati,Mango,400,600,300.0,6.0
+Natte,Groundnut,0,25,5.6,4.0
+Natte,Groundnut,25,50,16.9,4.0
+Natte,Groundnut,50,100,32.1,4.0
+Natte,Groundnut,100,150,50.6,4.0
+Natte,Groundnut,150,250,76.5,4.0
+Natte,Groundnut,250,400,117.0,4.0
+Natte,Groundnut,400,600,168.8,4.0
+Navane Hybrid,Foxtail Millet(Navane),0,25,5.0,4.0
+Navane Hybrid,Foxtail Millet(Navane),25,50,15.0,4.0
+Navane Hybrid,Foxtail Millet(Navane),50,100,28.5,4.0
+Navane Hybrid,Foxtail Millet(Navane),100,150,45.0,4.0
+Navane Hybrid,Foxtail Millet(Navane),150,250,68.0,4.0
+Navane Hybrid,Foxtail Millet(Navane),250,400,104.0,4.0
+Navane Hybrid,Foxtail Millet(Navane),400,600,150.0,4.0
+Neelam,Mango,0,25,10.0,6.0
+Neelam,Mango,25,50,30.0,6.0
+Neelam,Mango,50,100,57.0,6.0
+Neelam,Mango,100,150,90.0,6.0
+Neelam,Mango,150,250,136.0,6.0
+Neelam,Mango,250,400,208.0,6.0
+Neelam,Mango,400,600,300.0,6.0
+Neem Seed,Neem Seed,0,25,5.6,4.0
+Neem Seed,Neem Seed,25,50,16.9,4.0
+Neem Seed,Neem Seed,50,100,32.1,4.0
+Neem Seed,Neem Seed,100,150,50.6,4.0
+Neem Seed,Neem Seed,150,250,76.5,4.0
+Neem Seed,Neem Seed,250,400,117.0,4.0
+Neem Seed,Neem Seed,400,600,168.8,4.0
+Onion,Onion,0,25,6.9,5.0
+Onion,Onion,25,50,20.6,5.0
+Onion,Onion,50,100,39.2,5.0
+Onion,Onion,100,150,61.9,5.0
+Onion,Onion,150,250,93.5,5.0
+Onion,Onion,250,400,143.0,5.0
+Onion,Onion,400,600,206.2,5.0
+Other,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Other,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Other,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Other,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Other,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Other,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Other,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Other,Bengal Gram(Gram)(Whole),0,25,5.2,4.0
+Other,Bengal Gram(Gram)(Whole),25,50,15.8,4.0
+Other,Bengal Gram(Gram)(Whole),50,100,29.9,4.0
+Other,Bengal Gram(Gram)(Whole),100,150,47.2,4.0
+Other,Bengal Gram(Gram)(Whole),150,250,71.4,4.0
+Other,Bengal Gram(Gram)(Whole),250,400,109.2,4.0
+Other,Bengal Gram(Gram)(Whole),400,600,157.5,4.0
+Other,Black Gram (Urd Beans)(Whole),0,25,5.2,4.0
+Other,Black Gram (Urd Beans)(Whole),25,50,15.8,4.0
+Other,Black Gram (Urd Beans)(Whole),50,100,29.9,4.0
+Other,Black Gram (Urd Beans)(Whole),100,150,47.2,4.0
+Other,Black Gram (Urd Beans)(Whole),150,250,71.4,4.0
+Other,Black Gram (Urd Beans)(Whole),250,400,109.2,4.0
+Other,Black Gram (Urd Beans)(Whole),400,600,157.5,4.0
+Other,Brinjal,0,25,10.0,6.0
+Other,Brinjal,25,50,30.0,6.0
+Other,Brinjal,50,100,57.0,6.0
+Other,Brinjal,100,150,90.0,6.0
+Other,Brinjal,150,250,136.0,6.0
+Other,Brinjal,250,400,208.0,6.0
+Other,Brinjal,400,600,300.0,6.0
+Other,Carrot,0,25,8.8,5.0
+Other,Carrot,25,50,26.2,5.0
+Other,Carrot,50,100,49.9,5.0
+Other,Carrot,100,150,78.8,5.0
+Other,Carrot,150,250,119.0,5.0
+Other,Carrot,250,400,182.0,5.0
+Other,Carrot,400,600,262.5,5.0
+Other,Chili Red,0,25,5.6,4.5
+Other,Chili Red,25,50,16.9,4.5
+Other,Chili Red,50,100,32.1,4.5
+Other,Chili Red,100,150,50.6,4.5
+Other,Chili Red,150,250,76.5,4.5
+Other,Chili Red,250,400,117.0,4.5
+Other,Chili Red,400,600,168.8,4.5
+Other,Chrysanthemum(Loose),0,25,12.5,7.0
+Other,Chrysanthemum(Loose),25,50,37.5,7.0
+Other,Chrysanthemum(Loose),50,100,71.2,7.0
+Other,Chrysanthemum(Loose),100,150,112.5,7.0
+Other,Chrysanthemum(Loose),150,250,170.0,7.0
+Other,Chrysanthemum(Loose),250,400,260.0,7.0
+Other,Chrysanthemum(Loose),400,600,375.0,7.0
+Other,Coconut,0,25,5.6,4.0
+Other,Coconut,25,50,16.9,4.0
+Other,Coconut,50,100,32.1,4.0
+Other,Coconut,100,150,50.6,4.0
+Other,Coconut,150,250,76.5,4.0
+Other,Coconut,250,400,117.0,4.0
+Other,Coconut,400,600,168.8,4.0
+Other,Copra,0,25,5.6,4.0
+Other,Copra,25,50,16.9,4.0
+Other,Copra,50,100,32.1,4.0
+Other,Copra,100,150,50.6,4.0
+Other,Copra,150,250,76.5,4.0
+Other,Copra,250,400,117.0,4.0
+Other,Copra,400,600,168.8,4.0
+Other,Cotton,0,25,5.6,4.5
+Other,Cotton,25,50,16.9,4.5
+Other,Cotton,50,100,32.1,4.5
+Other,Cotton,100,150,50.6,4.5
+Other,Cotton,150,250,76.5,4.5
+Other,Cotton,250,400,117.0,4.5
+Other,Cotton,400,600,168.8,4.5
+Other,Dry Chillies,0,25,5.6,4.5
+Other,Dry Chillies,25,50,16.9,4.5
+Other,Dry Chillies,50,100,32.1,4.5
+Other,Dry Chillies,100,150,50.6,4.5
+Other,Dry Chillies,150,250,76.5,4.5
+Other,Dry Chillies,250,400,117.0,4.5
+Other,Dry Chillies,400,600,168.8,4.5
+Other,Duster Beans,0,25,10.0,6.0
+Other,Duster Beans,25,50,30.0,6.0
+Other,Duster Beans,50,100,57.0,6.0
+Other,Duster Beans,100,150,90.0,6.0
+Other,Duster Beans,150,250,136.0,6.0
+Other,Duster Beans,250,400,208.0,6.0
+Other,Duster Beans,400,600,300.0,6.0
+Other,Foxtail Millet(Navane),0,25,5.0,4.0
+Other,Foxtail Millet(Navane),25,50,15.0,4.0
+Other,Foxtail Millet(Navane),50,100,28.5,4.0
+Other,Foxtail Millet(Navane),100,150,45.0,4.0
+Other,Foxtail Millet(Navane),150,250,68.0,4.0
+Other,Foxtail Millet(Navane),250,400,104.0,4.0
+Other,Foxtail Millet(Navane),400,600,150.0,4.0
+Other,Ginger(Dry),0,25,5.6,4.5
+Other,Ginger(Dry),25,50,16.9,4.5
+Other,Ginger(Dry),50,100,32.1,4.5
+Other,Ginger(Dry),100,150,50.6,4.5
+Other,Ginger(Dry),150,250,76.5,4.5
+Other,Ginger(Dry),250,400,117.0,4.5
+Other,Ginger(Dry),400,600,168.8,4.5
+Other,Groundnut,0,25,5.6,4.0
+Other,Groundnut,25,50,16.9,4.0
+Other,Groundnut,50,100,32.1,4.0
+Other,Groundnut,100,150,50.6,4.0
+Other,Groundnut,150,250,76.5,4.0
+Other,Groundnut,250,400,117.0,4.0
+Other,Groundnut,400,600,168.8,4.0
+Other,Gur(Jaggery),0,25,5.6,5.0
+Other,Gur(Jaggery),25,50,16.9,5.0
+Other,Gur(Jaggery),50,100,32.1,5.0
+Other,Gur(Jaggery),100,150,50.6,5.0
+Other,Gur(Jaggery),150,250,76.5,5.0
+Other,Gur(Jaggery),250,400,117.0,5.0
+Other,Gur(Jaggery),400,600,168.8,5.0
+Other,Jaggery,0,25,5.6,5.0
+Other,Jaggery,25,50,16.9,5.0
+Other,Jaggery,50,100,32.1,5.0
+Other,Jaggery,100,150,50.6,5.0
+Other,Jaggery,150,250,76.5,5.0
+Other,Jaggery,250,400,117.0,5.0
+Other,Jaggery,400,600,168.8,5.0
+Other,Lint,0,25,5.6,4.5
+Other,Lint,25,50,16.9,4.5
+Other,Lint,50,100,32.1,4.5
+Other,Lint,100,150,50.6,4.5
+Other,Lint,150,250,76.5,4.5
+Other,Lint,250,400,117.0,4.5
+Other,Lint,400,600,168.8,4.5
+Other,Mango,0,25,10.0,6.0
+Other,Mango,25,50,30.0,6.0
+Other,Mango,50,100,57.0,6.0
+Other,Mango,100,150,90.0,6.0
+Other,Mango,150,250,136.0,6.0
+Other,Mango,250,400,208.0,6.0
+Other,Mango,400,600,300.0,6.0
+Other,Marigold(Calcutta),0,25,12.5,7.0
+Other,Marigold(Calcutta),25,50,37.5,7.0
+Other,Marigold(Calcutta),50,100,71.2,7.0
+Other,Marigold(Calcutta),100,150,112.5,7.0
+Other,Marigold(Calcutta),150,250,170.0,7.0
+Other,Marigold(Calcutta),250,400,260.0,7.0
+Other,Marigold(Calcutta),400,600,375.0,7.0
+Other,Millets,0,25,5.0,4.0
+Other,Millets,25,50,15.0,4.0
+Other,Millets,50,100,28.5,4.0
+Other,Millets,100,150,45.0,4.0
+Other,Millets,150,250,68.0,4.0
+Other,Millets,250,400,104.0,4.0
+Other,Millets,400,600,150.0,4.0
+Other,Mustard,0,25,5.6,4.0
+Other,Mustard,25,50,16.9,4.0
+Other,Mustard,50,100,32.1,4.0
+Other,Mustard,100,150,50.6,4.0
+Other,Mustard,150,250,76.5,4.0
+Other,Mustard,250,400,117.0,4.0
+Other,Mustard,400,600,168.8,4.0
+Other,Onion,0,25,6.9,5.0
+Other,Onion,25,50,20.6,5.0
+Other,Onion,50,100,39.2,5.0
+Other,Onion,100,150,61.9,5.0
+Other,Onion,150,250,93.5,5.0
+Other,Onion,250,400,143.0,5.0
+Other,Onion,400,600,206.2,5.0
+Other,Potato,0,25,6.9,5.0
+Other,Potato,25,50,20.6,5.0
+Other,Potato,50,100,39.2,5.0
+Other,Potato,100,150,61.9,5.0
+Other,Potato,150,250,93.5,5.0
+Other,Potato,250,400,143.0,5.0
+Other,Potato,400,600,206.2,5.0
+Other,Ragi(Finger Millet),0,25,5.0,4.0
+Other,Ragi(Finger Millet),25,50,15.0,4.0
+Other,Ragi(Finger Millet),50,100,28.5,4.0
+Other,Ragi(Finger Millet),100,150,45.0,4.0
+Other,Ragi(Finger Millet),150,250,68.0,4.0
+Other,Ragi(Finger Millet),250,400,104.0,4.0
+Other,Ragi(Finger Millet),400,600,150.0,4.0
+Other,Rice,0,25,5.0,4.0
+Other,Rice,25,50,15.0,4.0
+Other,Rice,50,100,28.5,4.0
+Other,Rice,100,150,45.0,4.0
+Other,Rice,150,250,68.0,4.0
+Other,Rice,250,400,104.0,4.0
+Other,Rice,400,600,150.0,4.0
+Other,Rose(Loose)),0,25,12.5,7.0
+Other,Rose(Loose)),25,50,37.5,7.0
+Other,Rose(Loose)),50,100,71.2,7.0
+Other,Rose(Loose)),100,150,112.5,7.0
+Other,Rose(Loose)),150,250,170.0,7.0
+Other,Rose(Loose)),250,400,260.0,7.0
+Other,Rose(Loose)),400,600,375.0,7.0
+Other,Soapnut(Antawala/Retha),0,25,5.6,4.0
+Other,Soapnut(Antawala/Retha),25,50,16.9,4.0
+Other,Soapnut(Antawala/Retha),50,100,32.1,4.0
+Other,Soapnut(Antawala/Retha),100,150,50.6,4.0
+Other,Soapnut(Antawala/Retha),150,250,76.5,4.0
+Other,Soapnut(Antawala/Retha),250,400,117.0,4.0
+Other,Soapnut(Antawala/Retha),400,600,168.8,4.0
+Other,Sunflower,0,25,5.6,4.0
+Other,Sunflower,25,50,16.9,4.0
+Other,Sunflower,50,100,32.1,4.0
+Other,Sunflower,100,150,50.6,4.0
+Other,Sunflower,150,250,76.5,4.0
+Other,Sunflower,250,400,117.0,4.0
+Other,Sunflower,400,600,168.8,4.0
+Other,Wheat,0,25,5.0,4.0
+Other,Wheat,25,50,15.0,4.0
+Other,Wheat,50,100,28.5,4.0
+Other,Wheat,100,150,45.0,4.0
+Other,Wheat,150,250,68.0,4.0
+Other,Wheat,250,400,104.0,4.0
+Other,Wheat,400,600,150.0,4.0
+Pachha Bale,Banana,0,25,10.0,6.0
+Pachha Bale,Banana,25,50,30.0,6.0
+Pachha Bale,Banana,50,100,57.0,6.0
+Pachha Bale,Banana,100,150,90.0,6.0
+Pachha Bale,Banana,150,250,136.0,6.0
+Pachha Bale,Banana,250,400,208.0,6.0
+Pachha Bale,Banana,400,600,300.0,6.0
+Paddy,Paddy(Common),0,25,5.0,4.0
+Paddy,Paddy(Common),25,50,15.0,4.0
+Paddy,Paddy(Common),50,100,28.5,4.0
+Paddy,Paddy(Common),100,150,45.0,4.0
+Paddy,Paddy(Common),150,250,68.0,4.0
+Paddy,Paddy(Common),250,400,104.0,4.0
+Paddy,Paddy(Common),400,600,150.0,4.0
+Paddy Medium,Paddy(Common),0,25,5.0,4.0
+Paddy Medium,Paddy(Common),25,50,15.0,4.0
+Paddy Medium,Paddy(Common),50,100,28.5,4.0
+Paddy Medium,Paddy(Common),100,150,45.0,4.0
+Paddy Medium,Paddy(Common),150,250,68.0,4.0
+Paddy Medium,Paddy(Common),250,400,104.0,4.0
+Paddy Medium,Paddy(Common),400,600,150.0,4.0
+Paddy fine,Paddy(Common),0,25,5.0,4.0
+Paddy fine,Paddy(Common),25,50,15.0,4.0
+Paddy fine,Paddy(Common),50,100,28.5,4.0
+Paddy fine,Paddy(Common),100,150,45.0,4.0
+Paddy fine,Paddy(Common),150,250,68.0,4.0
+Paddy fine,Paddy(Common),250,400,104.0,4.0
+Paddy fine,Paddy(Common),400,600,150.0,4.0
+Papaya,Papaya,0,25,10.0,6.0
+Papaya,Papaya,25,50,30.0,6.0
+Papaya,Papaya,50,100,57.0,6.0
+Papaya,Papaya,100,150,90.0,6.0
+Papaya,Papaya,150,250,136.0,6.0
+Papaya,Papaya,250,400,208.0,6.0
+Papaya,Papaya,400,600,300.0,6.0
+Peas Wet,Peas Wet,0,25,10.0,6.0
+Peas Wet,Peas Wet,25,50,30.0,6.0
+Peas Wet,Peas Wet,50,100,57.0,6.0
+Peas Wet,Peas Wet,100,150,90.0,6.0
+Peas Wet,Peas Wet,150,250,136.0,6.0
+Peas Wet,Peas Wet,250,400,208.0,6.0
+Peas Wet,Peas Wet,400,600,300.0,6.0
+Pomogranate,Pomegranate,0,25,10.0,6.0
+Pomogranate,Pomegranate,25,50,30.0,6.0
+Pomogranate,Pomegranate,50,100,57.0,6.0
+Pomogranate,Pomegranate,100,150,90.0,6.0
+Pomogranate,Pomegranate,150,250,136.0,6.0
+Pomogranate,Pomegranate,250,400,208.0,6.0
+Pomogranate,Pomegranate,400,600,300.0,6.0
+Popcorn,Maize,0,25,5.0,4.0
+Popcorn,Maize,25,50,15.0,4.0
+Popcorn,Maize,50,100,28.5,4.0
+Popcorn,Maize,100,150,45.0,4.0
+Popcorn,Maize,150,250,68.0,4.0
+Popcorn,Maize,250,400,104.0,4.0
+Popcorn,Maize,400,600,150.0,4.0
+Potato,Potato,0,25,6.9,5.0
+Potato,Potato,25,50,20.6,5.0
+Potato,Potato,50,100,39.2,5.0
+Potato,Potato,100,150,61.9,5.0
+Potato,Potato,150,250,93.5,5.0
+Potato,Potato,250,400,143.0,5.0
+Potato,Potato,400,600,206.2,5.0
+Pro Agro 4212,Maize,0,25,5.0,4.0
+Pro Agro 4212,Maize,25,50,15.0,4.0
+Pro Agro 4212,Maize,50,100,28.5,4.0
+Pro Agro 4212,Maize,100,150,45.0,4.0
+Pro Agro 4212,Maize,150,250,68.0,4.0
+Pro Agro 4212,Maize,250,400,104.0,4.0
+Pro Agro 4212,Maize,400,600,150.0,4.0
+Pusa Basmati Raw (Old),Rice,0,25,5.0,4.0
+Pusa Basmati Raw (Old),Rice,25,50,15.0,4.0
+Pusa Basmati Raw (Old),Rice,50,100,28.5,4.0
+Pusa Basmati Raw (Old),Rice,100,150,45.0,4.0
+Pusa Basmati Raw (Old),Rice,150,250,68.0,4.0
+Pusa Basmati Raw (Old),Rice,250,400,104.0,4.0
+Pusa Basmati Raw (Old),Rice,400,600,150.0,4.0
+Raddish,Raddish,0,25,8.8,5.0
+Raddish,Raddish,25,50,26.2,5.0
+Raddish,Raddish,50,100,49.9,5.0
+Raddish,Raddish,100,150,78.8,5.0
+Raddish,Raddish,150,250,119.0,5.0
+Raddish,Raddish,250,400,182.0,5.0
+Raddish,Raddish,400,600,262.5,5.0
+Rajgiri,Mango,0,25,10.0,6.0
+Rajgiri,Mango,25,50,30.0,6.0
+Rajgiri,Mango,50,100,57.0,6.0
+Rajgiri,Mango,100,150,90.0,6.0
+Rajgiri,Mango,150,250,136.0,6.0
+Rajgiri,Mango,250,400,208.0,6.0
+Rajgiri,Mango,400,600,300.0,6.0
+Rashi,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Rashi,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Rashi,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Rashi,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Rashi,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Rashi,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Rashi,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Raspuri,Mango,0,25,10.0,6.0
+Raspuri,Mango,25,50,30.0,6.0
+Raspuri,Mango,50,100,57.0,6.0
+Raspuri,Mango,100,150,90.0,6.0
+Raspuri,Mango,150,250,136.0,6.0
+Raspuri,Mango,250,400,208.0,6.0
+Raspuri,Mango,400,600,300.0,6.0
+Red,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+Red,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+Red,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+Red,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+Red,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+Red,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+Red,Arecanut(Betelnut/Supari),400,600,168.8,4.0
+Red,Ragi(Finger Millet),0,25,5.0,4.0
+Red,Ragi(Finger Millet),25,50,15.0,4.0
+Red,Ragi(Finger Millet),50,100,28.5,4.0
+Red,Ragi(Finger Millet),100,150,45.0,4.0
+Red,Ragi(Finger Millet),150,250,68.0,4.0
+Red,Ragi(Finger Millet),250,400,104.0,4.0
+Red,Ragi(Finger Millet),400,600,150.0,4.0
+Red,Red gram/Arhar/Tur(whole),0,25,5.2,4.0
+Red,Red gram/Arhar/Tur(whole),25,50,15.8,4.0
+Red,Red gram/Arhar/Tur(whole),50,100,29.9,4.0
+Red,Red gram/Arhar/Tur(whole),100,150,47.2,4.0
+Red,Red gram/Arhar/Tur(whole),150,250,71.4,4.0
+Red,Red gram/Arhar/Tur(whole),250,400,109.2,4.0
+Red,Red gram/Arhar/Tur(whole),400,600,157.5,4.0
+Ridgeguard(Tori),Ridgeguard(Tori),0,25,10.0,6.0
+Ridgeguard(Tori),Ridgeguard(Tori),25,50,30.0,6.0
+Ridgeguard(Tori),Ridgeguard(Tori),50,100,57.0,6.0
+Ridgeguard(Tori),Ridgeguard(Tori),100,150,90.0,6.0
+Ridgeguard(Tori),Ridgeguard(Tori),150,250,136.0,6.0
+Ridgeguard(Tori),Ridgeguard(Tori),250,400,208.0,6.0
+Ridgeguard(Tori),Ridgeguard(Tori),400,600,300.0,6.0
+Round,Brinjal,0,25,10.0,6.0
+Round,Brinjal,25,50,30.0,6.0
+Round,Brinjal,50,100,57.0,6.0
+Round,Brinjal,100,150,90.0,6.0
+Round,Brinjal,150,250,136.0,6.0
+Round,Brinjal,250,400,208.0,6.0
+Round,Brinjal,400,600,300.0,6.0
+Round/Long,Brinjal,0,25,10.0,6.0
+Round/Long,Brinjal,25,50,30.0,6.0
+Round/Long,Brinjal,50,100,57.0,6.0
+Round/Long,Brinjal,100,150,90.0,6.0
+Round/Long,Brinjal,150,250,136.0,6.0
+Round/Long,Brinjal,250,400,208.0,6.0
+Round/Long,Brinjal,400,600,300.0,6.0
+Sajje,Sajje,0,25,5.0,4.0
+Sajje,Sajje,25,50,15.0,4.0
+Sajje,Sajje,50,100,28.5,4.0
+Sajje,Sajje,100,150,45.0,4.0
+Sajje,Sajje,150,250,68.0,4.0
+Sajje,Sajje,250,400,104.0,4.0
+Sajje,Sajje,400,600,150.0,4.0
+Same/Savi Local,Same/Savi,0,25,5.0,4.0
+Same/Savi Local,Same/Savi,25,50,15.0,4.0
+Same/Savi Local,Same/Savi,50,100,28.5,4.0
+Same/Savi Local,Same/Savi,100,150,45.0,4.0
+Same/Savi Local,Same/Savi,150,250,68.0,4.0
+Same/Savi Local,Same/Savi,250,400,104.0,4.0
+Same/Savi Local,Same/Savi,400,600,150.0,4.0
+Sarbati Raw,Rice,0,25,5.0,4.0
+Sarbati Raw,Rice,25,50,15.0,4.0
+Sarbati Raw,Rice,50,100,28.5,4.0
+Sarbati Raw,Rice,100,150,45.0,4.0
+Sarbati Raw,Rice,150,250,68.0,4.0
+Sarbati Raw,Rice,250,400,104.0,4.0
+Sarbati Raw,Rice,400,600,150.0,4.0
+Seemebadanekai,Seemebadnekai,0,25,8.8,5.0
+Seemebadanekai,Seemebadnekai,25,50,26.2,5.0
+Seemebadanekai,Seemebadnekai,50,100,49.9,5.0
+Seemebadanekai,Seemebadnekai,100,150,78.8,5.0
+Seemebadanekai,Seemebadnekai,150,250,119.0,5.0
+Seemebadanekai,Seemebadnekai,250,400,182.0,5.0
+Seemebadanekai,Seemebadnekai,400,600,262.5,5.0
+Small,Coconut,0,25,5.6,4.0
+Small,Coconut,25,50,16.9,4.0
+Small,Coconut,50,100,32.1,4.0
+Small,Coconut,100,150,50.6,4.0
+Small,Coconut,150,250,76.5,4.0
+Small,Coconut,250,400,117.0,4.0
+Small,Coconut,400,600,168.8,4.0
+Small,Copra,0,25,5.6,4.0
+Small,Copra,25,50,16.9,4.0
+Small,Copra,50,100,32.1,4.0
+Small,Copra,100,150,50.6,4.0
+Small,Copra,150,250,76.5,4.0
+Small,Copra,250,400,117.0,4.0
+Small,Copra,400,600,168.8,4.0
+Snakeguard,Snakeguard,0,25,10.0,6.0
+Snakeguard,Snakeguard,25,50,30.0,6.0
+Snakeguard,Snakeguard,50,100,57.0,6.0
+Snakeguard,Snakeguard,100,150,90.0,6.0
+Snakeguard,Snakeguard,150,250,136.0,6.0
+Snakeguard,Snakeguard,250,400,208.0,6.0
+Snakeguard,Snakeguard,400,600,300.0,6.0
+Sona,Paddy(Common),0,25,5.0,4.0
+Sona,Paddy(Common),25,50,15.0,4.0
+Sona,Paddy(Common),50,100,28.5,4.0
+Sona,Paddy(Common),100,150,45.0,4.0
+Sona,Paddy(Common),150,250,68.0,4.0
+Sona,Paddy(Common),250,400,104.0,4.0
+Sona,Paddy(Common),400,600,150.0,4.0
+Sona,Rice,0,25,5.0,4.0
+Sona,Rice,25,50,15.0,4.0
+Sona,Rice,50,100,28.5,4.0
+Sona,Rice,100,150,45.0,4.0
+Sona,Rice,150,250,68.0,4.0
+Sona,Rice,250,400,104.0,4.0
+Sona,Rice,400,600,150.0,4.0
+Sona Fine,Rice,0,25,5.0,4.0
+Sona Fine,Rice,25,50,15.0,4.0
+Sona Fine,Rice,50,100,28.5,4.0
+Sona Fine,Rice,100,150,45.0,4.0
+Sona Fine,Rice,150,250,68.0,4.0
+Sona Fine,Rice,250,400,104.0,4.0
+Sona Fine,Rice,400,600,150.0,4.0
+Sunflower,Sunflower,0,25,5.6,4.0
+Sunflower,Sunflower,25,50,16.9,4.0
+Sunflower,Sunflower,50,100,32.1,4.0
+Sunflower,Sunflower,100,150,50.6,4.0
+Sunflower,Sunflower,150,250,76.5,4.0
+Sunflower,Sunflower,250,400,117.0,4.0
+Sunflower,Sunflower,400,600,168.8,4.0
+Super Fine,Wheat,0,25,5.0,4.0
+Super Fine,Wheat,25,50,15.0,4.0
+Super Fine,Wheat,50,100,28.5,4.0
+Super Fine,Wheat,100,150,45.0,4.0
+Super Fine,Wheat,150,250,68.0,4.0
+Super Fine,Wheat,250,400,104.0,4.0
+Super Fine,Wheat,400,600,150.0,4.0
+Suvarnagadde,Suvarna Gadde,0,25,6.9,5.0
+Suvarnagadde,Suvarna Gadde,25,50,20.6,5.0
+Suvarnagadde,Suvarna Gadde,50,100,39.2,5.0
+Suvarnagadde,Suvarna Gadde,100,150,61.9,5.0
+Suvarnagadde,Suvarna Gadde,150,250,93.5,5.0
+Suvarnagadde,Suvarna Gadde,250,400,143.0,5.0
+Suvarnagadde,Suvarna Gadde,400,600,206.2,5.0
+Sweet Corn (For Biscuits),Maize,0,25,5.0,4.0
+Sweet Corn (For Biscuits),Maize,25,50,15.0,4.0
+Sweet Corn (For Biscuits),Maize,50,100,28.5,4.0
+Sweet Corn (For Biscuits),Maize,100,150,45.0,4.0
+Sweet Corn (For Biscuits),Maize,150,250,68.0,4.0
+Sweet Corn (For Biscuits),Maize,250,400,104.0,4.0
+Sweet Corn (For Biscuits),Maize,400,600,150.0,4.0
+Sweet Potato,Sweet Potato,0,25,6.9,5.0
+Sweet Potato,Sweet Potato,25,50,20.6,5.0
+Sweet Potato,Sweet Potato,50,100,39.2,5.0
+Sweet Potato,Sweet Potato,100,150,61.9,5.0
+Sweet Potato,Sweet Potato,150,250,93.5,5.0
+Sweet Potato,Sweet Potato,250,400,143.0,5.0
+Sweet Potato,Sweet Potato,400,600,206.2,5.0
+Sweet Pumpkin,Sweet Pumpkin,0,25,8.8,5.0
+Sweet Pumpkin,Sweet Pumpkin,25,50,26.2,5.0
+Sweet Pumpkin,Sweet Pumpkin,50,100,49.9,5.0
+Sweet Pumpkin,Sweet Pumpkin,100,150,78.8,5.0
+Sweet Pumpkin,Sweet Pumpkin,150,250,119.0,5.0
+Sweet Pumpkin,Sweet Pumpkin,250,400,182.0,5.0
+Sweet Pumpkin,Sweet Pumpkin,400,600,262.5,5.0
+Tamarind Fruit,Tamarind Fruit,0,25,5.6,4.5
+Tamarind Fruit,Tamarind Fruit,25,50,16.9,4.5
+Tamarind Fruit,Tamarind Fruit,50,100,32.1,4.5
+Tamarind Fruit,Tamarind Fruit,100,150,50.6,4.5
+Tamarind Fruit,Tamarind Fruit,150,250,76.5,4.5
+Tamarind Fruit,Tamarind Fruit,250,400,117.0,4.5
+Tamarind Fruit,Tamarind Fruit,400,600,168.8,4.5
+Tamarind Seed,Tamarind Seed,0,25,5.6,4.5
+Tamarind Seed,Tamarind Seed,25,50,16.9,4.5
+Tamarind Seed,Tamarind Seed,50,100,32.1,4.5
+Tamarind Seed,Tamarind Seed,100,150,50.6,4.5
+Tamarind Seed,Tamarind Seed,150,250,76.5,4.5
+Tamarind Seed,Tamarind Seed,250,400,117.0,4.5
+Tamarind Seed,Tamarind Seed,400,600,168.8,4.5
+Tender Coconut,Tender Coconut,0,25,10.0,6.0
+Tender Coconut,Tender Coconut,25,50,30.0,6.0
+Tender Coconut,Tender Coconut,50,100,57.0,6.0
+Tender Coconut,Tender Coconut,100,150,90.0,6.0
+Tender Coconut,Tender Coconut,150,250,136.0,6.0
+Tender Coconut,Tender Coconut,250,400,208.0,6.0
+Tender Coconut,Tender Coconut,400,600,300.0,6.0
+Thogarikai,Thogrikai,0,25,8.8,5.0
+Thogarikai,Thogrikai,25,50,26.2,5.0
+Thogarikai,Thogrikai,50,100,49.9,5.0
+Thogarikai,Thogrikai,100,150,78.8,5.0
+Thogarikai,Thogrikai,150,250,119.0,5.0
+Thogarikai,Thogrikai,250,400,182.0,5.0
+Thogarikai,Thogrikai,400,600,262.5,5.0
+Thondekai,Thondekai,0,25,10.0,6.0
+Thondekai,Thondekai,25,50,30.0,6.0
+Thondekai,Thondekai,50,100,57.0,6.0
+Thondekai,Thondekai,100,150,90.0,6.0
+Thondekai,Thondekai,150,250,136.0,6.0
+Thondekai,Thondekai,250,400,208.0,6.0
+Thondekai,Thondekai,400,600,300.0,6.0
+Tomato,Tomato,0,25,10.0,6.0
+Tomato,Tomato,25,50,30.0,6.0
+Tomato,Tomato,50,100,57.0,6.0
+Tomato,Tomato,100,150,90.0,6.0
+Tomato,Tomato,150,250,136.0,6.0
+Tomato,Tomato,250,400,208.0,6.0
+Tomato,Tomato,400,600,300.0,6.0
+Totapuri,Mango,0,25,10.0,6.0
+Totapuri,Mango,25,50,30.0,6.0
+Totapuri,Mango,50,100,57.0,6.0
+Totapuri,Mango,100,150,90.0,6.0
+Totapuri,Mango,150,250,136.0,6.0
+Totapuri,Mango,250,400,208.0,6.0
+Totapuri,Mango,400,600,300.0,6.0
+Turmeric,Turmeric,0,25,5.6,4.5
+Turmeric,Turmeric,25,50,16.9,4.5
+Turmeric,Turmeric,50,100,32.1,4.5
+Turmeric,Turmeric,100,150,50.6,4.5
+Turmeric,Turmeric,150,250,76.5,4.5
+Turmeric,Turmeric,250,400,117.0,4.5
+Turmeric,Turmeric,400,600,168.8,4.5
+Unde,Gur(Jaggery),0,25,5.6,5.0
+Unde,Gur(Jaggery),25,50,16.9,5.0
+Unde,Gur(Jaggery),50,100,32.1,5.0
+Unde,Gur(Jaggery),100,150,50.6,5.0
+Unde,Gur(Jaggery),150,250,76.5,5.0
+Unde,Gur(Jaggery),250,400,117.0,5.0
+Unde,Gur(Jaggery),400,600,168.8,5.0
+Unde,Jaggery,0,25,5.6,5.0
+Unde,Jaggery,25,50,16.9,5.0
+Unde,Jaggery,50,100,32.1,5.0
+Unde,Jaggery,100,150,50.6,5.0
+Unde,Jaggery,150,250,76.5,5.0
+Unde,Jaggery,250,400,117.0,5.0
+Unde,Jaggery,400,600,168.8,5.0
+Water Melon,Water Melon,0,25,10.0,6.0
+Water Melon,Water Melon,25,50,30.0,6.0
+Water Melon,Water Melon,50,100,57.0,6.0
+Water Melon,Water Melon,100,150,90.0,6.0
+Water Melon,Water Melon,150,250,136.0,6.0
+Water Melon,Water Melon,250,400,208.0,6.0
+Water Melon,Water Melon,400,600,300.0,6.0
+White,"Sesamum(Sesame,Gingelly,Til)",0,25,5.6,4.0
+White,"Sesamum(Sesame,Gingelly,Til)",25,50,16.9,4.0
+White,"Sesamum(Sesame,Gingelly,Til)",50,100,32.1,4.0
+White,"Sesamum(Sesame,Gingelly,Til)",100,150,50.6,4.0
+White,"Sesamum(Sesame,Gingelly,Til)",150,250,76.5,4.0
+White,"Sesamum(Sesame,Gingelly,Til)",250,400,117.0,4.0
+White,"Sesamum(Sesame,Gingelly,Til)",400,600,168.8,4.0
+White Pumpkin,White Pumpkin,0,25,8.8,5.0
+White Pumpkin,White Pumpkin,25,50,26.2,5.0
+White Pumpkin,White Pumpkin,50,100,49.9,5.0
+White Pumpkin,White Pumpkin,100,150,78.8,5.0
+White Pumpkin,White Pumpkin,150,250,119.0,5.0
+White Pumpkin,White Pumpkin,250,400,182.0,5.0
+White Pumpkin,White Pumpkin,400,600,262.5,5.0
+Yellow,Jowar(Sorghum),0,25,5.0,4.0
+Yellow,Jowar(Sorghum),25,50,15.0,4.0
+Yellow,Jowar(Sorghum),50,100,28.5,4.0
+Yellow,Jowar(Sorghum),100,150,45.0,4.0
+Yellow,Jowar(Sorghum),150,250,68.0,4.0
+Yellow,Jowar(Sorghum),250,400,104.0,4.0
+Yellow,Jowar(Sorghum),400,600,150.0,4.0
+Yellow,Maize,0,25,5.0,4.0
+Yellow,Maize,25,50,15.0,4.0
+Yellow,Maize,50,100,28.5,4.0
+Yellow,Maize,100,150,45.0,4.0
+Yellow,Maize,150,250,68.0,4.0
+Yellow,Maize,250,400,104.0,4.0
+Yellow,Maize,400,600,150.0,4.0
+Yellow,Soyabean,0,25,5.6,4.0
+Yellow,Soyabean,25,50,16.9,4.0
+Yellow,Soyabean,50,100,32.1,4.0
+Yellow,Soyabean,100,150,50.6,4.0
+Yellow,Soyabean,150,250,76.5,4.0
+Yellow,Soyabean,250,400,117.0,4.0
+Yellow,Soyabean,400,600,168.8,4.0
+api,Arecanut(Betelnut/Supari),0,25,5.6,4.0
+api,Arecanut(Betelnut/Supari),25,50,16.9,4.0
+api,Arecanut(Betelnut/Supari),50,100,32.1,4.0
+api,Arecanut(Betelnut/Supari),100,150,50.6,4.0
+api,Arecanut(Betelnut/Supari),150,250,76.5,4.0
+api,Arecanut(Betelnut/Supari),250,400,117.0,4.0
+api,Arecanut(Betelnut/Supari),400,600,168.8,4.0
