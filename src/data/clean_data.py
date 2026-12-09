@@ -3,9 +3,21 @@
 from pathlib import Path
 import pandas as pd
 
-DATA_DIR = Path(__file__).resolve().parent / "data"
+BASE_DIR = Path(__file__).resolve().parents[2]
+DATA_DIR = BASE_DIR / "data"
 OUTPUT_PATH = DATA_DIR / "cleaned_agricultural_prices.csv"
 KEY_COLUMNS = ["Arrival_Date", "District", "Market", "Commodity", "Variety", "Grade"]
+EXCLUDED_COMMODITIES = {
+    "Bull",
+    "Calf",
+    "Cow",
+    "Goat",
+    "Ox",
+    "She Buffalo",
+    "She Goat",
+    "Sheep",
+    "Wood",
+}
 
 
 def load_raw_data(data_dir: Path) -> pd.DataFrame:
@@ -24,7 +36,6 @@ def standardize_text_columns(df: pd.DataFrame) -> pd.DataFrame:
     for col in ["District", "Market", "Commodity", "Variety", "Grade"]:
         df[col] = df[col].astype(str).str.strip()
 
-    # Use Commodity_Code to unify spelling variants to the most frequent name.
     canonical_commodity = (
         df.groupby("Commodity_Code")["Commodity"]
         .agg(lambda s: s.value_counts().index[0])
@@ -35,13 +46,11 @@ def standardize_text_columns(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def clean_dataset(df: pd.DataFrame) -> pd.DataFrame:
-    """Select useful columns, deduplicate, parse dates, and add time features."""
+    """Select useful columns, filter non-crop items, deduplicate, and add time features."""
     df = standardize_text_columns(df)
+    df = df[~df["Commodity"].isin(EXCLUDED_COMMODITIES)].copy()
 
-    # Keep only ML-relevant columns (drop State, Commodity_Code, Min_Price, Max_Price).
     df = df[KEY_COLUMNS + ["Modal_Price"]].copy()
-
-    # Remove exact duplicates, then aggregate remaining key-duplicates by median price.
     df = df.drop_duplicates()
     df["Arrival_Date"] = pd.to_datetime(df["Arrival_Date"], format="%d/%m/%Y")
     df = (
@@ -51,7 +60,6 @@ def clean_dataset(df: pd.DataFrame) -> pd.DataFrame:
         .reset_index(drop=True)
     )
 
-    # Extract numeric calendar features for ML models.
     df["Year"] = df["Arrival_Date"].dt.year
     df["Month"] = df["Arrival_Date"].dt.month
     df["Day"] = df["Arrival_Date"].dt.day
