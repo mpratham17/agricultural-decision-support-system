@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KrishiNiti — Smart Farm Strategy</title>
+  <link rel="icon" type="image/jpeg" href="/static/logo.jpg" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left-spacer" aria-hidden="true"></div>
+      <div class="brand">
+        <div class="brand-icon">
+          <img src="/static/logo.jpg" alt="KrishiNiti Logo" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">KrishiNiti</h1>
+          <p class="brand-subtitle">Smart Farm Strategy · Sell, Store, or Transport Advisor</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="header-badge">
+          <span class="dot"></span>
+          <span>Random Forest Engine</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro-strip">
+      <p>
+        Compare <strong>Selling Today</strong>, <strong>Storing for Later</strong>, or
+        <strong>Transporting to Another Mandi</strong> — factoring in storage fees, transport rates,
+        and crop spoilage.
+      </p>
+      <div class="presets" aria-label="Quick sample crops">
+        <span class="presets-label">Try a sample:</span>
+        <button type="button" class="preset-btn" data-preset="tomato">Tomato · Kolar (10 q)</button>
+        <button type="button" class="preset-btn" data-preset="copra">Copra · Tiptur (20 q)</button>
+        <button type="button" class="preset-btn" data-preset="potato">Potato · Bangarpet (15 q)</button>
+      </div>
+    </section>
+
+    <div class="workspace-grid">
+      <section class="card form-card" aria-labelledby="form-heading">
+        <div class="card-header">
+          <span class="step-pill">Step 1</span>
+          <h2 id="form-heading">Your Harvest Details</h2>
+        </div>
+
+        <form id="recommend-form">
+          <div class="form-group-title">Origin Mandi</div>
+          <div class="field-row">
+            <div class="field">
+              <label for="district">District</label>
+              <select id="district" name="district" required></select>
+            </div>
+            <div class="field">
+              <label for="market">Mandi / Market</label>
+              <select id="market" name="market" required></select>
+            </div>
+          </div>
+
+          <div class="form-group-title">Crop Information</div>
+          <div class="field-row">
+            <div class="field">
+              <label for="commodity">Commodity</label>
+              <select id="commodity" name="commodity" required></select>
+            </div>
+            <div class="field">
+              <label for="variety">Variety</label>
+              <select id="variety" name="variety" required></select>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="grade">Grade</label>
+              <select id="grade" name="grade" required></select>
+            </div>
+            <div class="field">
+              <label for="quantity">Quantity (Quintals)</label>
+              <input id="quantity" name="quantity" type="number" min="0.5" step="0.5" value="10" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="target-date">
+              Selling / Start Date
+              <span class="optional-tag">Optional</span>
+            </label>
+            <input id="target-date" name="date" type="date" />
+          </div>
+
+          <div class="field">
+            <label for="current-price">
+              Today's Local Mandi Price (₹ / Quintal)
+              <span class="optional-tag">Optional</span>
+            </label>
+            <input
+              id="current-price"
+              name="current_price"
+              type="number"
+              min="1"
+              step="1"
+              placeholder="Leave blank to use Random Forest estimate"
+            />
+            <div id="latest-price-hint" class="price-hint">Loading latest mandi records...</div>
+          </div>
+
+          <details class="advanced-box">
+            <summary>More Options (Forecast Days, Custom Destination)</summary>
+            <div class="advanced-inner">
+              <div class="field">
+                <label for="horizon-days">Forecast Window (Days)</label>
+                <select id="horizon-days" name="horizon_days">
+                  <option value="7">7 Days</option>
+                  <option value="14" selected>14 Days</option>
+                  <option value="21">21 Days</option>
+                </select>
+              </div>
+
+              <div class="form-group-title">Optional Custom Destination Mandis</div>
+              <div class="field-row three-col">
+                <div class="field">
+                  <label for="cand-district">Dest. District</label>
+                  <select id="cand-district">
+                    <option value="">Auto-compare all</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="cand-market">Dest. Market</label>
+                  <select id="cand-market">
+                    <option value="">Select market</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="cand-distance">Distance (km)</label>
+                  <input id="cand-distance" type="number" min="1" step="1" placeholder="e.g. 45" />
+                </div>
+              </div>
+              <button type="button" id="add-cand-btn" class="secondary-btn">+ Add Destination Market</button>
+              <ul id="cand-list" class="cand-list" aria-label="Added destination markets"></ul>
+            </div>
+          </details>
+
+          <button id="submit-btn" type="submit" class="primary-btn">
+            <span id="submit-spinner" class="spinner" hidden aria-hidden="true"></span>
+            <span id="submit-text">Find Best Profit Strategy</span>
+          </button>
+
+          <div id="error-banner" class="error-banner" hidden></div>
+        </form>
+      </section>
+
+      <section class="results-column" aria-live="polite">
+        <div id="empty-state" class="card empty-state">
+          <div class="empty-illustration" aria-hidden="true">🌾</div>
+          <h2>Ready to Compare Your Options</h2>
+          <p>
+            Select your district, mandi, crop, and harvest quantity on the left, then click
+            <strong>Find Best Profit Strategy</strong> to see whether you should sell today,
+            store, or transport.
+          </p>
+        </div>
+
+        <div id="results-panel" hidden>
+          <div id="hero-banner" class="hero-banner">
+            <div class="hero-top">
+              <span class="hero-badge" id="hero-badge">RECOMMENDED STRATEGY</span>
+              <span class="hero-meta" id="hero-meta"></span>
+            </div>
+            <h2 id="hero-headline" class="hero-headline"></h2>
+            <div class="hero-metrics">
+              <div class="hero-metric">
+                <span class="metric-label">Expected Net Profit</span>
+                <span class="metric-value" id="hero-profit">₹0</span>
+              </div>
+              <div class="hero-metric">
+                <span class="metric-label">Extra Gain vs. Selling Today</span>
+                <span class="metric-value accent" id="hero-gain">+₹0</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <span class="step-pill">Step 2</span>
+            <h3>All Evaluated Options (Ranked by Net Profit)</h3>
+          </div>
+          <div id="options-grid" class="options-grid"></div>
+
+          <div class="card forecast-card">
+            <div class="forecast-header">
+              <div>
+                <h3>Random Forest Price Forecast</h3>
+                <p id="forecast-subtitle" class="forecast-subtitle"></p>
+              </div>
+              <div class="forecast-pill" id="forecast-range-pill"></div>
+            </div>
+            <div id="forecast-chart-wrap" class="forecast-chart-wrap"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>KrishiNiti · Powered by tuned Random Forest price forecasting &amp; post-harvest cost/spoilage modeling.</span>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
